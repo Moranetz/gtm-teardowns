@@ -10,7 +10,7 @@
 
 Three companies, one teardown per company. Each teardown is what I would write up to prepare for a final-round interview at the company in question. The work is public, in two senses: the analysis uses only publicly observable signals (pricing pages, hiring posts, founder podcasts, public benchmarks, customer case studies, public earnings if applicable), and the teardown itself is public because the discipline of publishing forces the analysis to survive scrutiny.
 
-The companies were picked for archetype-fit with my profile (behavioral scientist who codes; PosePrompter Stripe stack in production; pre-registered research program on the empirical foundations of sales; deep B2B founder-buyer empathy). They are not endorsements; they are positioning bets I would defend in a hiring conversation.
+I picked these companies because they fit how I actually work: I ship the kind of software they sell — the PosePrompter Stripe billing stack runs in production — and I publish my analysis of how persuasion and closing work instead of claiming I already have it figured out. They aren't endorsements. They're bets I'd defend in a hiring conversation.
 
 ---
 
@@ -19,7 +19,7 @@ The companies were picked for archetype-fit with my profile (behavioral scientis
 | File | Company | Seat I'm closing for | Why this target |
 | --- | --- | --- | --- |
 | [`teardowns/01-stripe.md`](teardowns/01-stripe.md) | Stripe | Funded Startups AE | Founder-to-founder commerce, Stripe stack already in my production code, the seat my whole portfolio was built for |
-| [`teardowns/02-clay.md`](teardowns/02-clay.md) | Clay | Mid-Market AE / Strategic AE | Sales-tooling category, founder-led, writes like behavioral scientists, the company most likely to read this teardown end to end |
+| [`teardowns/02-clay.md`](teardowns/02-clay.md) | Clay | Mid-Market AE / Strategic AE | Sales-tooling category, founder-led, the company most likely to read this teardown end to end |
 | [`teardowns/03-linear.md`](teardowns/03-linear.md) | Linear | Enterprise / Mid-Market AE | Founder-led, writing-quality cult, expansion motion on a beloved IC tool moving up-market |
 
 ---
