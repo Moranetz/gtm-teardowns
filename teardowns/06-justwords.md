@@ -1,9 +1,9 @@
-# Where I'd take Just Words' first dedicated sales motion
+# Just Words' first dedicated sales motion
 
-> A one-page teardown of the Founding AE seat at JustAI / Just Words
-> (getjust.ai), by Marion Moranetz. Built from public surfaces — the site,
+> A one-page look at how JustAI / Just Words
+> (getjust.ai) could sell, by Marion Moranetz. Built from public surfaces — the site,
 > the YC posting (live 2026-06-11), the YC company page. Where I'm inferring
-> I say so. No inside data; this is how I'd think about it on day one.
+> I say so. No inside data; this is how it looks from outside.
 
 ---
 
@@ -45,7 +45,7 @@ which is where a $150K+ ACV conversation can actually live.
    a natural demo arc and an expansion path — land on Decisioning, expand to
    the full lifecycle.
 
-## The gaps I'd inherit
+## The gaps I see
 
 1. **Two stories on two surfaces.** The site sells "a modern workflow for
    lifecycle marketing"; the YC surface sells "1-1 hyper-personalized
@@ -59,18 +59,7 @@ which is where a $150K+ ACV conversation can actually live.
    The first AE's real KPI in quarter one is one closed logo with zero
    founder calls in the cycle — that is the proof the playbook exists.
 
-## 30-60-90
-
-- **Days 0–30** — Sit every founder-led call; write the objection log.
-  Stand up the dogfood pipeline: own outbound running through the product,
-  experiment log public to prospects. Pick the positioning spine with Neha.
-- **Days 31–60** — Run the experiment-velocity discovery script on 20 growth
-  leaders at the case-study-adjacent ICP (PLG consumer/prosumer brands).
-  Draft the internal rate card from the first ten pricing conversations.
-- **Days 61–90** — Close one logo founder-free. Publish the dogfood
-  experiment results as the sales asset for hire #2.
-
 ## What this teardown is not
 
-Inside knowledge, an endorsement, or a promise the plan survives contact with
+Inside knowledge, an endorsement, or a promise the idea survives contact with
 non-public reality. It is what I could see from outside, taken seriously.

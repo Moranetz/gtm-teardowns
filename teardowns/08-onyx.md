@@ -1,9 +1,8 @@
-# Where I'd take Onyx's first sales motion
+# Onyx's first sales motion
 
-> A one-page teardown of the Founding AE seat at Onyx (onyx.app), by Marion
-> Moranetz. Built from public surfaces — the site, the GitHub repo, the YC
+> A one-page look at how Onyx (onyx.app) could sell, by Marion Moranetz. Built from public surfaces — the site, the GitHub repo, the YC
 > posting (live 2026-06-12) and company page. Where I'm inferring I say so.
-> No inside data; this is how I'd think about it on day one.
+> No inside data; this is how it looks from outside.
 
 ---
 
@@ -59,7 +58,7 @@ OUR mess?) into the close itself.
 3. **SOC 2 Type II + GDPR already done.** The compliance homework that
    stalls most AI deals at this stage is pre-cleared.
 
-## The gaps I'd inherit
+## The gaps I see
 
 1. **The license/paywall line is invisible.** What exactly does a
    self-hoster NOT get? If the answer isn't crisp and public, every
@@ -73,20 +72,8 @@ OUR mess?) into the close itself.
    The eval-as-POC motion (above) is also the defense: stop defending the
    public number, start generating the prospect's own.
 
-## 30-60-90
-
-- **Days 0–30** — Build the graded install-base map from repo/community
-  signals. Write the self-host vs. cloud vs. enterprise line with the
-  founders. Sit every inbound demo; log objections verbatim.
-- **Days 31–60** — Run the "you already run us" sequence on the top 20
-  graded accounts. Stand up the eval-as-POC kit (prospect corpus, 99
-  questions, scoring harness) with an engineer.
-- **Days 61–90** — First conversions closed from the map; the eval kit has
-  closed at least one deal a slide deck couldn't; deal stages + objection
-  doc written so hire #2 inherits a system, not anecdotes.
-
 ## What this teardown is not
 
-Inside knowledge, an endorsement, or a promise the plan survives contact
+Inside knowledge, an endorsement, or a promise the idea survives contact
 with non-public reality. It is what I could see from outside, taken
 seriously.

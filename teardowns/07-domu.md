@@ -1,9 +1,8 @@
-# Where I'd take Domu's expansion motion
+# Domu's expansion motion
 
-> A one-page teardown of the Founding AE/SDR seat at Domu (domu.ai), by
-> Marion Moranetz. Built from public surfaces — the site, the YC posting
+> A one-page look at how Domu (domu.ai) could sell, by Marion Moranetz. Built from public surfaces — the site, the YC posting
 > (live 2026-06-11), the YC company page. Where I'm inferring I say so. No
-> inside data; this is how I'd think about it on day one.
+> inside data; this is how it looks from outside.
 
 ---
 
@@ -47,36 +46,22 @@ one; that is the stakeholder the incumbent vendors ignore.
 3. **The compliance wall up front.** Four certifications above the fold is
    correct sequencing for this buyer.
 
-## The gaps I'd inherit
+## The gaps I see
 
 1. **The seat is underpriced for its scope.** $50–110K base for a role
    spanning expansion sales, CS systematization, and new-vertical
    development is below the market for any one of those. Either commission
-   and equity carry the real upside, or this role churns. (A candidate
-   should ask, plainly.)
+   and equity carry the real upside, or this role churns.
 2. **"AE or SDR" is a title fork.** The work described is account
-   management plus expansion closing. Which title lands matters for
-   whoever takes it — and for what the next employer reads.
+   management plus expansion closing. Whoever takes it needs to know which one it is.
 3. **Healthcare is named but not proven.** The product description claims
    financial services *and healthcare*; the proof wall is all
    finance/insurance. The first healthcare collections logo is the
    highest-value close available — it opens a second regulated vertical
    where the compliance moat transfers (HIPAA being the new wall to climb).
 
-## 30-60-90
-
-- **Days 0–30** — Map all existing accounts by deployed channel (voice/
-  SMS/email/WhatsApp) and debt class; the gaps are the expansion grid.
-  Interview the compliance contact at the two friendliest accounts.
-- **Days 31–60** — Run the "audited agents, new workloads" play on the top
-  three accounts. Draft the servicing-lifecycle expansion deck with the
-  complaints-reduction metric as the spine.
-- **Days 61–90** — One expansion close; one healthcare design-partner
-  conversation opened; the expansion playbook written so the motion
-  survives the next hire.
-
 ## What this teardown is not
 
-Inside knowledge, an endorsement, or a promise the plan survives contact
+Inside knowledge, an endorsement, or a promise the idea survives contact
 with non-public reality. It is what I could see from outside, taken
 seriously.

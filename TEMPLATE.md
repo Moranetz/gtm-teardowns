@@ -1,6 +1,6 @@
-# {Company} — Founding AE teardown
+# {Company}: how it sells to {segment}
 
-> ICP, pricing, messaging, and a 30-60-90 day plan for the Founding AE seat at {Company}. Based on publicly observable signals as of {month year}. Written because {Company} is hiring this seat now: {posting URL}.
+> Who buys, how pricing works, what the messaging gets right and where it is exposed. From public information as of {month year}.
 
 ---
 
@@ -10,7 +10,7 @@ What the product actually is, mechanically — not the category language. Who th
 
 ---
 
-## ICP — the Founding AE's territory
+## ICP — who buys
 
 Who buys, at what stage, with what stack already in place.
 
@@ -39,7 +39,7 @@ What's public, what the structure implies about deal size, cycle length, expansi
 
 **What {Company}'s messaging does right.** 2-3 numbered, mechanism-level observations.
 
-**Where the messaging is doing the standard SaaS thing.** 2-3 numbered gaps — each one a thing the Founding AE will have to compensate for in live conversations until marketing catches up.
+**Where the messaging is doing the standard SaaS thing.** 2-3 numbered gaps — each one a thing the sales team will have to compensate for in live conversations until marketing catches up.
 
 ---
 
@@ -53,20 +53,6 @@ What's public, what the structure implies about deal size, cycle length, expansi
 
 ---
 
-## 30-60-90 day plan
-
-### Days 0-30 — {theme}
-### Days 31-60 — {theme}
-### Days 61-90 — {theme}
-
-Each phase: 3-4 concrete actions with the metric that proves the phase worked. The plan should be specific enough that the founder could hand it to a different hire and check progress against it.
-
----
-
-## The outreach move
-
-This teardown goes to {founder name} directly — not into the application portal. The note is three sentences: what I built, the one finding they'll disagree with, the ask for 20 minutes. The teardown is the application.
-
 ## What this teardown is not
 
-Inside knowledge, an endorsement, or a promise the plan survives contact with non-public reality. It is what I could see from outside, taken seriously.
+Inside knowledge, an endorsement, or a promise the idea survives contact with non-public reality. It is what I could see from outside, taken seriously.

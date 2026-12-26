@@ -1,9 +1,9 @@
-# Where I'd take Willow's first enterprise motion
+# Willow's first enterprise motion
 
-> A one-page teardown of the Founding AE seat at Willow, by Marion Moranetz.
+> A one-page look at how Willow could sell, by Marion Moranetz.
 > Built from public surfaces — willowvoice.com, the pricing page, the YC
 > posting (live 2026-06-11). Where I'm inferring I say so. No inside data;
-> this is how I'd think about it on day one.
+> this is how it looks from outside.
 
 ---
 
@@ -59,7 +59,7 @@ convert to floor-wide expansion later.
    screens for proactivity by design will tolerate an AE who creates
    compelling events rather than waiting for them.
 
-## The gap I'd inherit
+## The gap I see
 
 The public surface is silent on the question the security-led motion makes
 unavoidable: **what happens to the audio and transcripts.** Retention,
@@ -69,20 +69,8 @@ before outbound starts, or the AE carries a security one-pager deal to deal.
 I'd push for the trust page in week one; it converts the scariest objection
 into the strongest differentiator, and it is the cheapest asset on the list.
 
-## 30-60-90, against the posting's own asks
-
-- **Days 0–30** — Build the account-scoring model with unmanaged-seat
-  density as the lead variable. Map the top 20 shadow-IT clusters. Ship the
-  security one-pager (or trust page) with the founding team.
-- **Days 31–60** — Run the risk-containment-first sequence on the top 10.
-  Stand up the accommodation-lane pipeline in parallel: identify need-based
-  power users among champions, draft the ADA-budget pitch.
-- **Days 61–90** — First two enterprise closes (one from each lane is the
-  goal), written deal-stage definitions, and the objection log that becomes
-  sales hire #2's ramp doc.
-
 ## What this teardown is not
 
-Inside knowledge, an endorsement, or a promise the plan survives contact
+Inside knowledge, an endorsement, or a promise the idea survives contact
 with non-public reality. It is what I could see from outside, taken
 seriously.

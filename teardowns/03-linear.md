@@ -1,6 +1,6 @@
-# Linear — Mid-Market / Enterprise AE teardown
+# Linear: how it sells to larger companies
 
-> ICP, pricing, messaging, and a 30-60-90 day plan for the Mid-Market or Enterprise AE seat at Linear. Based on publicly observable signals as of mid-2026.
+> Who buys, how pricing works, what the messaging gets right and where it is exposed. From public information, mid-2026.
 
 ---
 
@@ -10,7 +10,7 @@ Linear is the project-tracking and software-development platform that displaced 
 
 ---
 
-## ICP — Mid-Market and Enterprise seat
+## Who buys: Mid-Market and Enterprise
 
 Linear started product-led, expanding from individual developers to small teams to engineering organizations through team-led adoption. The Mid-Market and Enterprise AE seats are now the surface where Linear converts those team-led footholds into company-wide enterprise contracts.
 
@@ -87,43 +87,6 @@ Linear's external messaging is, alongside Stripe's, among the highest-quality wr
 
 ---
 
-## 30-60-90 day plan
+## Limits
 
-### Days 0-30 — Brand-voice fluency + product depth
-
-- **Use Linear daily for personal project tracking.** The AE who uses the product personally has fluency the AE who watches the demo doesn't. This is the most-underrated AE-onboarding move at any product-led-growth company.
-- **Read every engineering-blog post Linear has shipped.** The blog is the company's clearest voice. AEs who internalize the voice carry it into customer conversations; AEs who don't sound like generic SaaS reps in a Linear-shaped company.
-- **Map the top 50 target accounts and identify which engineering teams within each are already on Linear (via LinkedIn / blog mentions / observable signals).** This is the inheritance the AE is converting to expansion — the work is done by the time the AE arrives; the seat is converting it.
-- **Identify the security/IT contact at the top 20 accounts.** Pre-empt the procurement cycle by getting in front of the gating function before the commercial conversation starts.
-
-### Days 31-60 — Expansion-architect mode
-
-- **Run "expansion conversations" with the engineering-leader champions at 10-15 of the inherited accounts.** The standard discovery framework needs slight adjustment for expansion: Phase 1 surface is *how the existing Linear teams are using it*, not *what your project-management problem is*; Phase 2 impact is *what the productivity gap looks like between the Linear teams and the Jira teams*; Phase 3 cost-of-inaction is *what fragmentation across two tools is costing*; Phase 4 decision architecture is *who owns the company-wide-standardization decision and what their gate-cycle looks like*.
-- **Pre-empt the Jira-migration objection in every Mid-Market conversation.** Use the [objection-handling matrix's #4 response pattern](https://github.com/Moranetz/ae-playbook/blob/main/closing/objection-matrix.md) (switching-cost framing, peer-comparable migration path, concrete time-to-migration estimate).
-- **Run a parallel motion on the security/IT side.** SSO/SCIM/audit-log/permissions are commodity at the Enterprise tier; what's not commodity is the AE's ability to make the security review pleasant to run. AEs who pre-deliver complete security packets close 30-40% faster than AEs who respond reactively to security questions.
-- **Build the relationship with the SE / solutions team.** Linear's product is opinionated enough that customer questions about specific workflows require SE-level depth on a regular basis. AEs who pair tightly with SEs from day one outperform AEs who try to handle technical questions alone.
-
-### Days 61-90 — Closing + product feedback
-
-- **Close 2-4 Mid-Market / Enterprise deals.** The inherited adoption shortens the new-business cycle meaningfully; expansion contracts at companies with 3+ engineering teams on Linear are the highest-velocity deals in the seat.
-- **Document the 5 most common Jira-migration objections you've seen.** Send to the marketing team — there is a public-facing migration story Linear is currently not surfacing, and the AE who supplies the field data for it accelerates the company's whole motion.
-- **Identify the 3 product gaps that block adjacent-function expansion (product / design / marketing teams).** Send to product. Linear's expansion roadmap is partly waiting for AE-surfaced patterns; the AE who feeds product reliably becomes the AE the product team trusts.
-- **Begin building the Q+1 pipeline with 40 new accounts.** Continue the inherited-adoption mapping discipline. Linear's pipeline is structurally healthier than most B2B AE pipelines because the adoption work is done by the product, not by the AE — the AE's leverage is in conversion-cycle compression, not in cold acquisition.
-
----
-
-## The interview move
-
-The single question I would ask the hiring manager:
-
-> *"What's the part of the Enterprise expansion motion where the strongest AEs sound most different from the SaaS-AE default? Where is Linear hiring against the grain?"*
-
-The question signals (a) that I expect the seat to require a different operator-shape than a generic Enterprise SaaS AE, (b) that I want to learn the specific behavioral pattern that distinguishes Linear's top AEs, and (c) that I'm calibrating my own self-presentation to where the gap actually is.
-
-If the hiring manager names a specific behavior, my follow-up: *"How do you screen for that in the interview process?"* The follow-up reveals what they're actually testing for, which is the highest-leverage information in the conversation.
-
----
-
-## What this teardown is not
-
-This is observable-from-outside analysis. I don't know Linear's actual Enterprise deal mix, their internal forecast accuracy, or the specific competitive-win-rate against Jira. The teardown is the prior. The interview conversation is the update. The operator I would be in the seat is the one who updates priors quickly and visibly under new information — that posture is the discipline I would bring to the seat itself, applied first to the analysis of the seat.
+Written from public information in mid-2026. I don't know the company's real deal mix, close rates or forecasts, so treat this as a starting point. If something is wrong, open an issue.

@@ -1,6 +1,6 @@
-# Clay — Mid-Market / Strategic AE teardown
+# Clay: how it sells to mid-market and strategic buyers
 
-> ICP, pricing, messaging, and a 30-60-90 day plan for the Mid-Market or Strategic AE seat at Clay. Based on publicly observable signals as of mid-2026.
+> Who buys, how pricing works, what the messaging gets right and where it is exposed. From public information, mid-2026.
 
 ---
 
@@ -10,7 +10,7 @@ Clay is the data-enrichment and outbound-research platform that lets a GTM team 
 
 ---
 
-## ICP — Mid-Market and Strategic seat
+## Who buys: Mid-Market and Strategic
 
 Clay's customer base spans series-A startups (often founder-led GTM) through enterprise (50+ AE teams running coordinated outbound). The Mid-Market and Strategic AE seats sit on the upper-segment side of that range — companies with named RevOps leaders, multi-AE teams, and outbound budgets in the six-figure-annual range.
 
@@ -87,43 +87,6 @@ Clay's external messaging is among the most distinctive in the sales-tooling cat
 
 ---
 
-## 30-60-90 day plan
+## Limits
 
-### Days 0-30 — Methodology depth
-
-- **Build 10 example workflows from scratch in Clay.** Not template-copies — actually construct each workflow column-by-column. This is the credibility floor for talking to a Clay buyer. Every AE candidate the hiring manager has interviewed has watched the demo; very few have *built* in the product.
-- **Read every case study on clay.com.** Pattern-recognize across customers. Identify the three workflow archetypes that cover ~80% of Clay's value delivery.
-- **Talk to 5 existing Clay customers about their workflow architecture.** Get specific: how they use Clay, what they don't use Clay for, what was harder than expected, what surprised them. This is the SE-level depth the Strategic AE seat actually requires.
-- **Identify 30 target accounts.** Mid-Market companies (~200-1,000 employees) with multi-AE structures, hiring patterns suggesting outbound investment, and observable workflow needs that map to Clay's three archetypes.
-
-### Days 31-60 — Frame-shifting outbound
-
-- **Run outbound on the 30 accounts using the [ae-playbook templates](https://github.com/Moranetz/ae-playbook/blob/main/outbound/templates.md).** For each account, the message must frame-shift the recipient from "another data tool" to "workflow architecture." The R1 template (integration-mechanic) and R2 template (vendor-fatigue framing) are the strongest fits for the Clay buyer's appraisal pattern.
-- **Convert 8-10 to first-call.** Strategic-segment reply rates run lower than Funded Startups (because Clay is a less-known brand for cold buyers), but the buyers who reply are heavily qualified — methodology-curious operators self-select to engage.
-- **Run discovery using [Phase 1 + Phase 2 of the framework](https://github.com/Moranetz/ae-playbook/blob/main/discovery/framework.md).** The Clay buyer's pain is downstream of their current outbound workflow's data-quality friction. Phase 2 Impact questions on data-quality cost (manual SDR research time, false-positive enrichment cost, deliverability damage from poor data) are the highest-leverage moves.
-- **Pre-empt the "is this a tool or a workflow?" question in every call.** The buyer will ask it; the AE who has the answer already loaded outperforms the AE who has to construct it on the call.
-
-### Days 61-90 — Pipeline compounding + product feedback
-
-- **Close 2-4 Mid-Market / Strategic deals.** Realistic for the segment in the first 90 days.
-- **Identify and document the 3 workflow patterns most common in your pipeline.** Send to product. The product team is highly responsive to AE-surfaced workflow patterns because the templates-as-features feedback loop is a known company priority.
-- **Begin the Q+1 pipeline build with 40 new accounts.** Continue the frame-shifting outbound discipline. The discipline compounds — AEs who run the frame-shift cleanly for 3 months become AEs whose pipeline self-qualifies for the rest of their tenure.
-- **Build one public-facing artifact about Clay workflows.** A LinkedIn post, a short blog post, a Twitter thread. Whatever the right format is. The artifact serves two purposes: (a) reinforces the AE's own methodology-depth, (b) generates inbound signals from buyers who recognize the workflow archetype the AE is describing.
-
----
-
-## The interview move
-
-The single question I would ask the hiring manager:
-
-> *"What's the frame-shift you've watched the strongest AEs make in customer calls that the weaker AEs miss? Where does it usually surface?"*
-
-The question signals (a) that I expect the seat to be substantively different from a generic SaaS AE seat, (b) that I'm asking about the specific operator-skill that determines who wins in the segment, and (c) that I want to learn from the hiring manager's pattern-recognition rather than treat the interview as a one-way assessment.
-
-If the hiring manager names a frame-shift, I would follow up with: *"What's the leading indicator in the first 30 seconds of a call that tells you which frame the buyer is starting from?"* The follow-up forces the hiring manager to surface the diagnostic move the seat actually requires.
-
----
-
-## What this teardown is not
-
-This is publicly observable analysis. I don't know Clay's actual deal mix, churn dynamics, or pricing-discount patterns. The teardown is the prior; the interview conversation is the update. The strongest version of this work is the one where the hiring manager corrects the analysis live in the room and the candidate updates in real time. That is the operating mode I would bring to the seat.
+Written from public information in mid-2026. I don't know the company's real deal mix, close rates or forecasts, so treat this as a starting point. If something is wrong, open an issue.

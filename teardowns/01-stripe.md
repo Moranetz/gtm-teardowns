@@ -1,6 +1,6 @@
-# Stripe — Funded Startups AE teardown
+# Stripe: how it sells to funded startups
 
-> ICP, pricing, messaging, and a 30-60-90 day plan for the Funded Startups Account Executive seat at Stripe. Based on publicly observable signals as of mid-2026.
+> Who buys, how pricing works, what the messaging gets right and where it is exposed. From public information, mid-2026.
 
 ---
 
@@ -10,7 +10,7 @@ Stripe is the payments and financial-infrastructure platform for internet busine
 
 ---
 
-## ICP — Funded Startups specifically
+## Who buys: Funded Startups
 
 The Funded Startups segment at Stripe is the band of companies that have raised institutional capital (typically seed through Series B, sometimes later) but are still small enough that the buyer-side decision is founder-driven or near-founder-driven. The seat is **inbound-heavy** — Funded Startups self-select into Stripe because the developer-experience word-of-mouth has been doing the top-of-funnel work for a decade.
 
@@ -87,43 +87,6 @@ The two vulnerabilities above are both correctable — Stripe has the engineerin
 
 ---
 
-## 30-60-90 day plan
+## Limits
 
-### Days 0-30 — Saturation
-
-- **Read every line of stripe.com/docs.** Not just Payments. All of it. The credibility floor at Stripe is set by what the AE can name from the docs in a customer conversation. Every Funded Startups AE who has been there a year can name every docs page; the bar is "what can I name in week 4 that the customer didn't expect me to know."
-- **Shadow 20 customer calls across 10 different ICPs.** Pattern-recognize across customers — which products they're on, where they hit friction, where the cross-sell conversation happens organically.
-- **Memorize the integration paths for the top 5 frameworks** (Next.js + Stripe, React + Stripe Elements, Python + Stripe Python SDK, Node + stripe-node, Go + stripe-go). The customer will ask; the AE needs to answer without consulting a colleague.
-- **Identify the 50 most likely accounts.** Pull together a working list of Funded Startups that have either signaled payments-related hiring (engineer ads mentioning Stripe), product-related changes (recent launch of a billable feature), or volume-related growth (recent Series A/B rounds). Run the [ae-playbook outbound templates](https://github.com/Moranetz/ae-playbook/blob/main/outbound/templates.md) against the working list.
-
-### Days 31-60 — First-revenue motion
-
-- **Convert the top 10 of the 50 to first-call.** The Funded Startups motion has higher reply rates than most B2B segments because the buyer wants Stripe to call them — the work is calibrating the message to the customer's actual stage and need.
-- **Run 30-minute discovery calls using the [ae-playbook framework](https://github.com/Moranetz/ae-playbook/blob/main/discovery/framework.md).** The Phase 2 Impact + Phase 3 Cost-of-inaction sequence is exceptionally well-suited to founder buyers because founders are time-sensitive in ways enterprise buyers are not.
-- **Identify the 3 accounts most likely to expand within 60 days from a Payments-only deal to a multi-product deal.** Pre-position the cross-sell conversation in the first commercial cycle so the expansion has runway.
-- **Build the Funded Startups AE's first weekly cadence:** Mondays for outbound, Tuesdays-Thursdays for customer calls, Fridays for pipeline review and product-roadmap conversations with the SE team. The cadence is replicable across quarters and protects the deep-work blocks the seat needs.
-
-### Days 61-90 — Pattern compounding
-
-- **Close 3-5 deals.** Realistic for a Funded Startups AE in the first quarter given the inbound-warmth of the segment.
-- **Write a first internal post for the Funded Startups team.** Topic: the patterns from the first 30 customer calls — what's working in outbound, what's not, what the segment is asking for that we don't yet have a clean answer to. The post is the AE's commitment device for staying epistemically honest about the seat.
-- **Identify the 5 product gaps the seat is bumping against most frequently.** Send them to the relevant product manager with a memo. The Funded Startups segment is where Stripe's product feedback loop is fastest; the AE who feeds product reliably becomes the AE the product team trusts.
-- **Begin the Q+1 pipeline build.** Acquire the next 50 accounts. Funded Startups pipeline is volume-multiplicative — the AEs who build pipeline ahead of the quarter outperform the AEs who run reactive on inbound.
-
----
-
-## The interview move
-
-The single question I would ask the hiring manager:
-
-> *"What's the part of the Funded Startups motion where you'd want a new-hire AE to push back against the current playbook? Where are you still uncertain?"*
-
-The question does three things at once. (a) Signals that I expect to operate as a thinking partner, not a script-runner. (b) Surfaces what the hiring manager is actually thinking about the seat (vs. what the job description says). (c) Lets me match my 30-60-90 plan to the gap they name, which is the strongest possible answer to the next interview question.
-
-If the hiring manager cannot name a gap, that itself is information about the seat — and the next move in the interview is to ask the same question one level up.
-
----
-
-## What this teardown is not
-
-This is not insider analysis. I do not know what Stripe's Funded Startups deal mix actually looks like, what their close rates are, or where their internal forecasting models live. The analysis above uses publicly observable signals only. If I were sitting in the interview and the hiring manager corrected any of the above with internal data, my move would be to update the teardown live in the conversation — the discipline I would bring to the seat is the discipline of being correctable. The teardown is the *prior;* the conversation is the *update.*
+Written from public information in mid-2026. I don't know the company's real deal mix, close rates or forecasts, so treat this as a starting point. If something is wrong, open an issue.

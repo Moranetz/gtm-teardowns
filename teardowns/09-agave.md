@@ -1,9 +1,8 @@
-# Where I'd take Agave's outbound into new segments
+# Agave's outbound into new segments
 
-> A one-page teardown of the AE seat at Agave (useagave.com), by Marion
-> Moranetz. Built from public surfaces — the site, the YC posting (live
+> A one-page look at how Agave (useagave.com) could sell, by Marion Moranetz. Built from public surfaces — the site, the YC posting (live
 > 2026-06-12), the YC company page. Where I'm inferring I say so. No inside
-> data; this is how I'd think about it on day one.
+> data; this is how it looks from outside.
 
 ---
 
@@ -44,7 +43,7 @@ behind every send.
    wedge in this market — rip-and-replace is a dead pitch to a contractor
    mid-fiscal-year, and Agave's positioning never makes it.
 
-## The gap I'd inherit
+## The gap I see
 
 **The AI story is ahead of the shipped surface.** The category line is "AI
 Financial Operations," but the AI products (Agent Builder, AI Analytics)
@@ -55,19 +54,8 @@ vaporware for decades. Day-one discipline: sell what's shipped and
 quantified, position AI as the compounding roadmap — and push internally
 for one real Agent Builder case study before leading with it.
 
-## 30-60-90
-
-- **Days 0–30** — Build the ERP-segmented target map from hiring-ad and
-  permit data; pick the two segments with the densest signal. Shadow every
-  inbound demo; write the objection log per ERP segment.
-- **Days 31–60** — Run the stack-named outbound sequence on segment one.
-  Weekly Sales Review (the posting's ritual) gets a public-signal dashboard:
-  signals found → sends → meetings, by segment.
-- **Days 61–90** — First outbound-sourced closes; the segment playbook
-  written ERP-by-ERP so the next rep inherits campaigns, not a territory.
-
 ## What this teardown is not
 
-Inside knowledge, an endorsement, or a promise the plan survives contact
+Inside knowledge, an endorsement, or a promise the idea survives contact
 with non-public reality. It is what I could see from outside, taken
 seriously.
