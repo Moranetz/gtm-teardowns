@@ -21,7 +21,8 @@ the seat is won or lost.
 A closed-source AE buys intent data. Onyx's intent data is public and
 self-reporting: every GitHub issue, discussion thread, and community
 question is a company telling you they run Onyx in production — and *what
-stage* they've reached. The tells are graded:
+stage* they've reached. The tells are graded (these questions
+are examples I wrote, not quotes from real users):
 
 - "How do I configure the Slack connector" = team deployment, early.
 - "Okta/SAML SSO setup" = IT is now involved. Enterprise-readiness moment.

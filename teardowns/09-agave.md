@@ -20,10 +20,11 @@ Agave's product is ERP-shaped: fifteen named integrations (Sage 100/300/
 Intacct, Viewpoint Vista/Spectrum, Foundation, CMiC, QuickBooks, Procore,
 Autodesk Build…). Each ERP defines a micro-segment with its own
 reconciliation pain and its own vocabulary. And contractors publish their
-stack constantly — every "Staff Accountant — Sage 300 experience required"
-posting is a general contractor announcing (a) which ERP they run, (b) that
-the back office is strained enough to hire, and (c) the budget moment. A
-hiring feed filtered by ERP keyword is an intent database no sales-intel
+stack constantly. Take a made-up example: an ad for a staff accountant that asks
+for Sage 300 experience. That is a general contractor announcing (a) which ERP they run, (b) that
+the back office is strained enough to hire, and (c) the budget moment. Real ads
+are messier: some list several systems, and recruiters often leave out who
+the employer is. A hiring feed filtered by ERP keyword is an intent database no sales-intel
 tool sells: outbound lands as "you run Sage 300 with Procore — here is the
 exact double-entry pain we erase," written in the prospect's own system
 names, timed to the week they're feeling it. Permit filings and lien
