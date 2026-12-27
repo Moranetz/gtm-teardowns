@@ -29,6 +29,12 @@ Who buys, at what stage, with what stack already in place.
 
 ---
 
+## Where the buyer gives themselves away
+
+The public thing this buyer writes for somebody else: a job ad, a filing, a help question. What it shows, who else would write it, and whether you can tell who wrote it. [FIND-YOUR-BUYERS.md](FIND-YOUR-BUYERS.md) has the questions to ask.
+
+---
+
 ## Pricing-model analysis
 
 What's public, what the structure implies about deal size, cycle length, expansion mechanics, and where the money is made. Numbered observations, each ending in a commercial implication.
