@@ -28,9 +28,9 @@ prospecting database in this category is sitting in public view: who is
 developing, at what stage, under which protocol, with what issuance history.
 
 A developer who just registered a project but hasn't issued credits is
-mid-compliance-pain *right now*. A developer with a stalled issuance history is
-living the exact Excel-and-emailed-PDFs problem Offstream's homepage describes. That
-is intent data no generic sales-intelligence tool carries — and the job
+in the middle of the paperwork Offstream sells help with. A developer with a stalled issuance history is
+living the exact Excel-and-emailed-PDFs problem Offstream's homepage describes. The
+list is free and names the companies, and the job
 ad's 30-day goal ("map 50 new target developers") could be built from it,
 ranked by compliance stage instead of alphabetically. The same logic extends
 upstream: Offstream's Dynamic LCA is a *feasibility-stage* tool, which means the
@@ -69,4 +69,8 @@ non-public reality. It is what I could see from outside, taken seriously.
 
 "Transparent pricing" is gone from the homepage. The pricing page is still a 404.
 
-The site now sells a managed service ("We handle compliance") and lists one-time reports, including a feasibility check. It names Isometric, Puro.earth and Rainbow as partners. I still haven't tested whether a registry's public list would produce buyers.
+The site now sells a managed service ("We handle compliance") and lists one-time reports, including a feasibility check. It names Isometric, Puro.earth and Rainbow as partners.
+
+I also opened [Isometric's public list](https://registry.isometric.com/projects) on December 27 to see whether it gives you names. It does. Of 91 projects, 45 make biochar, and 29 of those had no certificates yet. Every one shows the company behind it, which comes to 26 companies. Four of the 29 still said their first certificates were expected in 2026, with four days left.
+
+That's about half of the job ad's "50 new target developers" from one page. Waiting is normal in this market, though, so being on the list doesn't mean a company is struggling with its paperwork. I haven't asked any of them.
