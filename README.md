@@ -1,10 +1,14 @@
 # gtm-teardowns
 
-How nine software companies sell, read from the outside: who buys, how pricing works, what the messaging gets right, and where I think they are exposed.
+Companies are often most candid when they're writing for somebody else.
+
+A contractor hiring an accountant lists the software the accountant must know. The ad is meant for applicants, but a company like Agave, which connects to that software, could read it as a list of who to call. At least one carbon registry publishes its projects and the credits they've issued, which could show Offstream who is stuck. Offstream gave something away too: its homepage promised transparent pricing while the pricing page returned a 404.
+
+These are nine short studies of how software companies sell, for founders working out who to approach first. They use pricing pages, job posts, docs and public records. The method has an uncomfortable side. In the Willow study, the opening call tells a company that its staff are already dictating work messages into software nobody approved.
+
+I wrote these in mid-2026 from outside, and haven't interviewed any of the companies' customers. A signal can be public, and well reasoned, and still not get anyone to buy.
 
 By Marion Moranetz, [github.com/Moranetz](https://github.com/Moranetz)
-
-I use only what anyone can see: pricing pages, job posts, docs, case studies and founder podcasts. A job post tells you which customer a company is about to chase. A pricing page that returns a 404 tells you something too, and Offstream had one while its homepage promised transparent pricing.
 
 | Company | What to read it for |
 | --- | --- |
@@ -18,7 +22,7 @@ I use only what anyone can see: pricing pages, job posts, docs, case studies and
 | [Clay](teardowns/02-clay.md) | A new category that buyers mistake for an old one |
 | [Linear](teardowns/03-linear.md) | Moving a tool engineers love into larger companies |
 
-All nine were written in mid-2026 and haven't been updated since. I had no inside information, and I haven't interviewed these companies' customers. If you work at one of them and I got it wrong, open an issue.
+The studies haven't been updated since. If you work at one of them and I got it wrong, open an issue.
 
 [TEMPLATE.md](TEMPLATE.md) is the outline I used, if you want to write your own.
 
