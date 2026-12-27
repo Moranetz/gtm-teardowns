@@ -1,4 +1,4 @@
-# gtm-teardowns
+# How nine software companies sell
 
 Companies are often most candid when they're writing for somebody else.
 
