@@ -53,7 +53,7 @@ convert to floor-wide expansion later.
 2. **The product page sells the mechanic** (hotkey → speak → formatted
    text, "works anywhere"), not an abstraction. Five-times-faster is a
    testable claim, and testable claims close.
-3. **The posting names the CEO and invites direct email.** A company that
+3. **The job ad names the CEO and invites direct email.** A company that
    screens for proactivity by design will probably accept a seller who gives
    buyers a reason to act now.
 

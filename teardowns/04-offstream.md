@@ -47,7 +47,7 @@ conference attendee lists are where they surface first.
 2. **"Vanta for carbon compliance" does real work.** It imports a known
    commercial motion (compliance-as-software, land-and-expand on audit pain)
    and shows what a deal should look like.
-3. **The posting itself sells.** Day-30/day-90 expectations written into the
+3. **The job ad itself sells.** Day-30/day-90 expectations written into the
    job ad is the most honest hiring artifact in this batch of postings.
 
 ## The gap I see
