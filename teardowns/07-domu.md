@@ -65,3 +65,9 @@ one; that is the stakeholder the incumbent vendors ignore.
 Inside knowledge, an endorsement, or a promise the idea survives contact
 with non-public reality. It is what I could see from outside, taken
 seriously.
+
+## Checked again, December 2026
+
+The expansion happened. The homepage now says the same engine handles payments, originations, renewals and everyday servicing. The "fewer complaints per 100 calls" figure is gone, and so is "Start a Pilot". The leading numbers are now debt resolved and cost per account, which are money figures, so the site no longer leads with the compliance outcome I praised.
+
+The sales role on its YC page now lists $70–150K. Healthcare is still in the YC description and still missing from the homepage.

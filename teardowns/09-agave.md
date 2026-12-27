@@ -60,3 +60,9 @@ for one real Agent Builder case study before leading with it.
 Inside knowledge, an endorsement, or a promise the idea survives contact
 with non-public reality. It is what I could see from outside, taken
 seriously.
+
+## Checked again, December 2026
+
+The main idea holds. Construction accounting ads still ask for Sage 300 or Viewpoint Vista by name, though many are posted by recruiters who don't say who the employer is.
+
+The company has moved on. Its site now says 600+ contractors and $90B in construction volume, and it raised a $15M Series A in July. AI Agents and AI Analytics are on the site as products and no longer marked "coming soon", so the gap I described looks closed.

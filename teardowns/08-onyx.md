@@ -61,11 +61,7 @@ OUR mess?) into the close itself.
 
 ## The gaps I see
 
-1. **The license/paywall line is invisible.** What exactly does a
-   self-hoster NOT get? If the answer isn't crisp and public, every
-   conversion conversation begins with the prospect suspecting a rug-pull.
-   Open-source-to-paid motions live or die on a clean, stable line — I'd
-   want it written, published, and founder-blessed in week one.
+1. **The license line takes work to find.** What exactly does a self-hoster not get? I first wrote that this was invisible, which was wrong. The repository's license puts the paid code in its own "ee" folders, and the pricing page lists what each plan adds. A buyer still has to read both.
 2. **Netflix is in the job post but not on the site.** Logo rights asymmetry
    is normal, but the AE should know precisely which names are usable in
    which rooms before the first deck goes out.
@@ -78,3 +74,9 @@ OUR mess?) into the close itself.
 Inside knowledge, an endorsement, or a promise the idea survives contact
 with non-public reality. It is what I could see from outside, taken
 seriously.
+
+## Checked again, December 2026
+
+Onyx announced on October 21, 2026 that it's joining Zoom. It says the product stays open source and separate, with the same team. The question of a first salesperson is mostly history now.
+
+One of my graded signals was also too generous. Single sign-on (SAML) is in the free version today, so a question about setting it up doesn't mean someone needs to pay. Permissions by role and inherited permissions are in the paid plan, so the third signal is the one I'd keep.

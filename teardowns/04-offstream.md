@@ -64,3 +64,9 @@ cheapest win-rate improvement visible from outside.
 
 Inside knowledge, an endorsement, or a promise the idea survives contact with
 non-public reality. It is what I could see from outside, taken seriously.
+
+## Checked again, December 2026
+
+"Transparent pricing" is gone from the homepage. The pricing page is still a 404.
+
+The site now sells a managed service ("We handle compliance") and lists one-time reports, including a feasibility check. It names Isometric, Puro.earth and Rainbow as partners. I still haven't tested whether a registry's public list would produce buyers.

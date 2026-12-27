@@ -33,7 +33,7 @@ Clay's customer base spans series-A startups (often founder-led GTM) through ent
 
 ## Pricing-model analysis
 
-Clay publishes tiered pricing (Starter, Explorer, Pro, Enterprise) with feature gates around seat count, credit allocation, and integration access. Public pricing tops out below $1k/month on the visible tier; enterprise pricing is custom and reportedly scales meaningfully above that for multi-AE teams.
+Clay publishes tiered pricing (Free, Launch, Growth, Enterprise), with limits on actions, data credits and features. Public pricing tops out below $1k/month on the visible tier; enterprise pricing is custom and reportedly scales meaningfully above that for multi-AE teams.
 
 **What the pricing structure tells me.**
 
@@ -43,7 +43,7 @@ Clay publishes tiered pricing (Starter, Explorer, Pro, Enterprise) with feature 
 
 3. **The integration tier-gating is a sophisticated commercial move.** The most powerful Clay workflows depend on integration access (specifically the LinkedIn-related integrations and certain third-party data sources). Tier-gating these creates clear upgrade triggers when a customer's workflows mature beyond the lower tier's reach.
 
-**The deal architecture implication.** Mid-Market / Strategic deals at Clay are 4-6 figure annual contracts with 2-4 month sales cycles. The motion is consultative — the AE is partly a workflow consultant, helping the buyer design the outbound architecture that maps to their go-to-market. The strongest AEs at Clay function as outbound-architecture co-designers, not as software vendors.
+**The deal architecture implication.** My guess is that these deals are four- to six-figure annual contracts that take two to four months. I don't have a source for either. The motion is consultative — the AE is partly a workflow consultant, helping the buyer design the outbound architecture that maps to their go-to-market. The strongest AEs at Clay function as outbound-architecture co-designers, not as software vendors.
 
 ---
 
@@ -83,10 +83,14 @@ Clay's external messaging is among the most distinctive in the sales-tooling cat
 
 1. **The category-education burden is real.** Clay is selling into a category that mostly doesn't exist yet. Buyers default to thinking of Clay as a ZoomInfo alternative, which is a frame Clay loses on (because ZoomInfo wins the database-shape comparison). The AE's first job in every deal is **frame-shifting the buyer from "data tool" to "workflow tool."** This is exhausting work, and AEs who can't carry the frame-shift consistently lose deals to incumbents.
 
-2. **The implementation curve is non-trivial.** Clay's most powerful workflows require non-trivial setup — chained columns, conditional logic, integration configuration. Customers who deploy Clay without the right setup investment underuse it dramatically, which then surfaces in renewal conversations as "we never really got value." This is a structurally fixable problem (customer success, more templates, better onboarding) but it's a present-tense risk the new-business AE has to be honest about. AEs who oversell the time-to-value end up with churning customers; AEs who undersell it lose deals to competitors who oversell time-to-value. The honest sweet spot is "Clay delivers in 4-6 weeks if the customer commits 4 hours per week of RevOps time."
+2. **The implementation curve is non-trivial.** Clay's most powerful workflows require non-trivial setup — chained columns, conditional logic, integration configuration. Customers who deploy Clay without the right setup investment underuse it dramatically, which then surfaces in renewal conversations as "we never really got value." This is a structurally fixable problem (customer success, more templates, better onboarding) but it's a present-tense risk the new-business AE has to be honest about. AEs who oversell the time-to-value end up with churning customers; AEs who undersell it lose deals to competitors who oversell time-to-value. The honest version is to say how long setup takes and how many hours a week the customer has to give it.
 
 ---
 
 ## Limits
 
 Written from public information in mid-2026. I don't know the company's real deal mix, close rates or forecasts, so treat this as a starting point. If something is wrong, open an issue.
+
+## Checked again, December 2026
+
+I first listed the plans under old names. An archived pricing page from June 9 already said Free, Launch and Growth, so I corrected them. The homepage still doesn't mention ZoomInfo or Apollo.

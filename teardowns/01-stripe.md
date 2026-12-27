@@ -63,7 +63,7 @@ Stripe's external messaging is, sentence-for-sentence, the highest-quality writi
 
 2. **The customer logos on the homepage do less work than they should.** Stripe's customer roster is among the best in software (Amazon, Shopify, Uber, Instacart, OpenAI, Anthropic, etc.). The homepage shows the logos but doesn't tell the story of *what each one specifically uses Stripe for.* A better-utilized customer roster would carry a one-line case-study per logo on the hover. The current treatment underuses the social-proof asset.
 
-3. **Funded Startups doesn't have a clear external surface.** Stripe Atlas (the incorporation product) is well-positioned. Stripe Climate is well-positioned. The Funded Startups motion itself doesn't have a clean public landing page that maps "if you're a Series A founder, here's specifically what we offer beyond the default tier." This is probably an intentional choice — Funded Startups is a sales-led motion, not a self-serve product — but it leaves a discoverability gap that good outbound could fill.
+3. **The startup page is aimed at the very beginning.** Stripe has a startups page with a program for venture-backed companies "just getting started". (I first wrote that no such page existed. It did.) I didn't find a page that tells a Series A founder what they'd get beyond the standard rates.
 
 ---
 
@@ -79,7 +79,7 @@ Stripe's external messaging is, sentence-for-sentence, the highest-quality writi
 
 ## Where Stripe is vulnerable
 
-1. **AI-payments is genuinely contested.** The AI-tooling category has its own emerging payments stack (LLM-API billing, agent-mediated commerce, usage-based pricing with non-trivial complexity). Stripe is well-positioned but not unambiguously winning. The Funded Startups AE selling to AI-native startups is doing competitive work against Lago, Metronome, Orb (usage-based billing) and against the AI labs' own internal billing stacks. The competitive frame here is "Stripe Billing is good enough that you should not rebuild it" — but the AE has to be ready to make that argument on the merits, not on brand inertia.
+1. **AI-payments is genuinely contested.** The AI-tooling category has its own emerging payments stack (LLM-API billing, agent-mediated commerce, usage-based pricing with non-trivial complexity). Stripe is well-positioned but not unambiguously winning. The Funded Startups AE selling to AI-native startups is doing competitive work against Lago and Orb (usage-based billing) and against the AI labs' own internal billing stacks. The competitive frame here is "Stripe Billing is good enough that you should not rebuild it" — but the AE has to be ready to make that argument on the merits, not on brand inertia.
 
 2. **The international-payments stack is uneven.** Stripe's domestic-US developer experience is exceptional; the international experience (especially in LATAM, India, MENA) is weaker than the US-domestic experience but is the segment where Funded Startups in those geographies are increasingly being founded. An AE who can defend Stripe's international roadmap convincingly will win more international-startup deals than a generalist AE.
 
@@ -90,3 +90,9 @@ The two vulnerabilities above are both correctable — Stripe has the engineerin
 ## Limits
 
 Written from public information in mid-2026. I don't know the company's real deal mix, close rates or forecasts, so treat this as a starting point. If something is wrong, open an issue.
+
+## Checked again, December 2026
+
+Stripe's pricing page now recommends Metronome for usage-based billing and sells it as a Stripe product. I had listed it as a competitor, so I took it out. The standard US card rate is still 2.9% + 30¢.
+
+The buyer descriptions and quota comments are my reasoning. I had no source inside the company.

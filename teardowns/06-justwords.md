@@ -47,10 +47,7 @@ which is where a $150K+ ACV conversation can actually live.
 
 ## The gaps I see
 
-1. **Two stories on two surfaces.** The site sells "a modern workflow for
-   lifecycle marketing"; the YC surface sells "1-1 hyper-personalized
-   messaging." Adjacent, not identical — and an enterprise CMO's team will
-   read both. Week one: pick the spine, in writing.
+1. **Two stories on one page.** The headline sells "a modern workflow for lifecycle marketing" and the line under it sells "1-1 personalization at scale." They're close, but a buyer has to work out which one they're paying for.
 2. **No public pricing, no packaging.** At $150–350K AE comp the deals must
    be mid-five to six figures; procurement needs something to hold. The AE
    will be inventing commercial packaging deal-by-deal until a rate card
@@ -63,3 +60,7 @@ which is where a $150K+ ACV conversation can actually live.
 
 Inside knowledge, an endorsement, or a promise the idea survives contact with
 non-public reality. It is what I could see from outside, taken seriously.
+
+## Checked again, December 2026
+
+The company goes by JustAI and its YC page lists 15 people. The site now calls itself a full-stack lifecycle marketing platform, which settles the two stories. (I first wrote that the site and the YC page each told a different one. The homepage told both.) The Grammarly result it shows has changed from "growth by 16%" to 7% more premium subscriptions. There is still no public pricing.

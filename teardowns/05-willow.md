@@ -61,16 +61,16 @@ convert to floor-wide expansion later.
 
 ## The gap I see
 
-The public surface is silent on the question the security-led motion makes
-unavoidable: **what happens to the audio and transcripts.** Retention,
-training-use, data residency — none of it is on the site. The first IT
-director I call will ask in minute five. Either a public trust page exists
-before outbound starts, or the AE carries a security one-pager deal to deal.
-I'd push for the trust page in week one; it converts the scariest objection
-into the strongest differentiator, and it is the cheapest asset on the list.
+I got this one wrong. I wrote that the site said nothing about what happens to audio and transcripts. An archived copy of the homepage from June 12 already advertised zero data retention and a privacy mode, and a June 21 copy of the security page says audio isn't stored and isn't used for training without consent.
+
+What's left is narrower. In June the pricing page listed SOC 2 and zero data retention only under the enterprise plan, while the homepage advertised both to everyone. An IT director would ask which one covers the staff already using it on cheaper plans.
 
 ## What this teardown is not
 
 Inside knowledge, an endorsement, or a promise the idea survives contact
 with non-public reality. It is what I could see from outside, taken
 seriously.
+
+## Checked again, December 2026
+
+Prices have changed. Pro is $12 a month billed yearly and Business is $28, so the team plan no longer costs less than the individual one. SOC 2 and enforced zero retention now come with Business, which makes the security call easier to act on: there is a plan to point to without a custom contract.

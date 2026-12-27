@@ -2,7 +2,7 @@
 
 Companies are often most candid when they're writing for somebody else.
 
-A contractor hiring an accountant lists the software the accountant must know. The ad is meant for applicants, but a company like Agave, which connects to that software, could read it as a list of who to call. At least one carbon registry publishes its projects and the credits they've issued, which could show Offstream who is stuck. Offstream gave something away too: its homepage promised transparent pricing while the pricing page returned a 404.
+A contractor hiring an accountant lists the software the accountant must know. The ad is meant for applicants, but a company like Agave, which connects to that software, could read it as a list of who to call. At least one carbon registry publishes its projects and the credits they've issued, which could show Offstream who is stuck. Offstream gave something away too: its homepage promised transparent pricing while the pricing page returned a 404. The promise has since been removed.
 
 These are nine short studies of how software companies sell, for founders working out who to approach first. They use pricing pages, job posts, docs and public records. The method has an uncomfortable side. In the Willow study, the opening call tells a company that its staff are already dictating work messages into software nobody approved.
 
@@ -22,7 +22,7 @@ By Marion Moranetz, [github.com/Moranetz](https://github.com/Moranetz)
 | [Clay](teardowns/02-clay.md) | A new category that buyers mistake for an old one |
 | [Linear](teardowns/03-linear.md) | Moving a tool engineers love into larger companies |
 
-The studies haven't been updated since. If you work at one of them and I got it wrong, open an issue.
+The studies were checked against the companies' own sites in December 2026, and each one ends with what had changed. Six also had something wrong from the start, usually because a page had been missed. Those are corrected and marked. If you work at one of these companies and something is still off, open an issue.
 
 [TEMPLATE.md](TEMPLATE.md) is the outline I used, if you want to write your own.
 

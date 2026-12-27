@@ -19,7 +19,6 @@ Linear started product-led, expanding from individual developers to small teams 
 - Has Linear already deployed in some engineering teams (often the most-respected teams)
 - Engineering leadership is the champion; IT / Procurement is the gate
 - Currently running Jira (or a hybrid of Linear-in-some-teams + Jira-in-others)
-- Increasingly aware that the "Linear teams" are the teams with better cycle-time metrics and the "Jira teams" are not
 
 **The appraisal pattern this archetype runs.**
 - **Relevance:** does this expansion conversation match where my best engineering teams already want to go?
@@ -33,17 +32,17 @@ Linear started product-led, expanding from individual developers to small teams 
 
 ## Pricing-model analysis
 
-Linear publishes per-seat pricing across Basic (free), Standard, and Plus tiers, plus an Enterprise tier with custom pricing. Visible per-seat pricing on the Plus tier is in the low-double-digits per user per month; Enterprise pricing scales meaningfully above that, especially for the SSO / SCIM / audit-log feature gates.
+Linear publishes per-seat pricing: Free, Basic at $10 and Business at $16 per user per month billed yearly, plus an Enterprise tier with custom pricing. SAML and SCIM are only in the Enterprise tier.
 
 **What the pricing structure tells me.**
 
-1. **The free + paid-tier funnel is doing serious top-of-funnel work.** Individual developers adopt Linear on the free tier, small teams adopt the Standard tier, and the AE seat is closing the conversion from "we have 3 teams on Linear" to "we are standardizing on Linear company-wide." The AE's commercial work is mostly downstream of product-led adoption.
+1. **The free + paid-tier funnel is doing serious top-of-funnel work.** Individual developers adopt Linear on the free tier, small teams adopt the Basic tier, and the AE seat is closing the conversion from "we have 3 teams on Linear" to "we are standardizing on Linear company-wide." The AE's commercial work is mostly downstream of product-led adoption.
 
 2. **The per-seat model creates predictable expansion mechanics.** Headcount growth in customer companies produces natural seat-count expansion. Customer-success motion on existing accounts is structurally a high-leverage activity.
 
 3. **The Enterprise-tier feature gates (SSO, SCIM, audit logging, advanced permissions) are the standard B2B-procurement security gates.** These are the gates IT and security teams require to approve company-wide deployment. The AE's commercial conversation often hinges on the IT-and-security team's sign-off cycle, not on the engineering team's preference (which is already pro-Linear by the time the AE is in the deal).
 
-**The deal architecture implication.** Mid-Market and Enterprise deals at Linear are 5-6 figure annual contracts with 3-6 month sales cycles. The motion is **expansion-led**, not new-logo-led — the AE inherits engineering-team adoption and converts it to company-wide commitment. The strongest AEs at Linear function as **rollout managers** in the commercial conversation: they understand the IT/security/procurement gates and the engineering-org political dynamics well enough to navigate both at once.
+**The deal architecture implication.** My guess is that these deals are five- to six-figure annual contracts that take three to six months. I don't have a source for either. The motion is **expansion-led**, not new-logo-led — the AE inherits engineering-team adoption and converts it to company-wide commitment. The strongest AEs at Linear function as **rollout managers** in the commercial conversation: they understand the IT/security/procurement gates and the engineering-org political dynamics well enough to navigate both at once.
 
 ---
 
@@ -63,7 +62,7 @@ Linear's external messaging is, alongside Stripe's, among the highest-quality wr
 
 1. **The Enterprise-tier landing page is generic.** Linear's main marketing surface is exceptional; the Enterprise-specific pages (SSO/SCIM/permissions/audit-log) are competent but generic. The voice flattens to standard B2B-security-language. This is probably the right move (IT/security buyers don't want manifesto-voice; they want checklist-voice), but it leaves a gap — the Enterprise-tier surface doesn't reinforce the brand the way the rest of Linear's marketing does.
 
-2. **The migration-from-Jira story is implicit, not explicit.** Linear's whole commercial momentum runs through "we are the modern alternative to Jira." Linear's marketing surface barely names Jira directly. This is a strategic choice (don't legitimize the incumbent by naming it), but it leaves the Mid-Market/Enterprise AE without a public-facing migration story to point at when the buyer asks the explicit Jira-comparison question. A more surfaced migration story would shorten Mid-Market sales cycles meaningfully.
+2. **The case against Jira lives on its own page.** I first wrote that Linear barely named Jira. An archived copy of its "Switch to Linear" page from June 7 names it several times and says Oscar Health moved 600 engineers in a month. The pricing page doesn't make that argument, so a buyer comparing prices has to go looking for it.
 
 3. **The pricing page is conventional.** Tiered, feature-gated, standard SaaS shape. The voice that makes Linear's product marketing distinctive is absent. A pricing page that named the *kinds of engineering organizations* each tier maps to would be more Linear-shaped than the current pricing page is.
 
@@ -90,3 +89,7 @@ Linear's external messaging is, alongside Stripe's, among the highest-quality wr
 ## Limits
 
 Written from public information in mid-2026. I don't know the company's real deal mix, close rates or forecasts, so treat this as a starting point. If something is wrong, open an issue.
+
+## Checked again, December 2026
+
+The "Switch" page is blunter now. It opens by saying large engineering organizations are replacing Jira, lists Salesforce and Yahoo among the companies that moved, and gives coding agents as the main reason. My point about the Jira story being too quiet is out of date.
