@@ -26,4 +26,6 @@ The studies were checked against the companies' own sites in December 2026, and 
 
 [TEMPLATE.md](TEMPLATE.md) is the outline I used, if you want to write your own.
 
+Once someone wants to buy, [Before you charge anyone](https://github.com/Moranetz/poseprompter-stripe-teardown) covers the payment mistakes I made. When you're raising, [Who should I email first?](https://moranetz.github.io/who-to-email-first/) picks five funds out of 146.
+
 MIT license.
