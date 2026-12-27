@@ -1,6 +1,6 @@
 # Domu's expansion motion
 
-> A one-page look at how Domu (domu.ai) could sell, by Marion Moranetz. Built from public surfaces — the site, the YC posting
+> A one-page look at how Domu (domu.ai) could sell, by Marion Moranetz. Built from public surfaces — the site, its YC job ad
 > (live 2026-06-11), the YC company page. Where I'm inferring I say so. No
 > inside data; this is how it looks from outside.
 
@@ -13,15 +13,15 @@ year-over-year growth, a million-plus in revenue per employee — and a job ad
 that says the quiet part: "this isn't a traditional sales role." It isn't.
 With logos like BNP Paribas already landed, the constraint is not demand;
 it is how much expansion one person can systematize inside accounts whose
-procurement cycles were designed to exhaust vendors. This seat is an
-expansion architect with a quota, not a hunter.
+procurement cycles were designed to exhaust vendors. The job is
+growing accounts it already has.
 
 ## The asymmetric move: the homepage already announced the strategy
 
 Domu's YC page says "debt collection." Domu's homepage says **"AI Agents
 Built For Intelligent Servicing."** That rebrand is the expansion thesis in
 public: collections is the wedge, the whole servicing lifecycle is the
-account plan. The expansion AE's map writes itself from that one word —
+account plan. The list of what to sell next follows from that one word:
 every existing collections deployment is a beachhead into payment
 reminders, retention saves, claims follow-up, onboarding verification:
 same channels, same compliance envelope, same integration, new budget
@@ -48,12 +48,12 @@ one; that is the stakeholder the incumbent vendors ignore.
 
 ## The gaps I see
 
-1. **The seat is underpriced for its scope.** $50–110K base for a role
-   spanning expansion sales, CS systematization, and new-vertical
-   development is below the market for any one of those. Either commission
-   and equity carry the real upside, or this role churns.
-2. **"AE or SDR" is a title fork.** The work described is account
-   management plus expansion closing. Whoever takes it needs to know which one it is.
+1. **It's asking one person to do three jobs.** The ad covers growing
+   existing accounts, organizing customer support and opening new
+   industries, for a $50–110K base. I'd expect one of the three to slip.
+2. **The job title can't decide.** It says "AE or SDR", meaning someone who
+   closes deals or someone who finds them. The work described is growing
+   existing accounts, which is neither.
 3. **Healthcare is named but not proven.** The product description claims
    financial services *and healthcare*; the proof wall is all
    finance/insurance. The first healthcare collections logo is the

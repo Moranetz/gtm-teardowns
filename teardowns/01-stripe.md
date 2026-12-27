@@ -12,7 +12,7 @@ Stripe is the payments and financial-infrastructure platform for internet busine
 
 ## Who buys: Funded Startups
 
-The Funded Startups segment at Stripe is the band of companies that have raised institutional capital (typically seed through Series B, sometimes later) but are still small enough that the buyer-side decision is founder-driven or near-founder-driven. The seat is **inbound-heavy** — Funded Startups self-select into Stripe because the developer-experience word-of-mouth has been doing the top-of-funnel work for a decade.
+The Funded Startups segment at Stripe is the band of companies that have raised institutional capital (typically seed through Series B, sometimes later) but are still small enough that the buyer-side decision is founder-driven or near-founder-driven. Demand is **mostly inbound**. Funded startups self-select into Stripe because the developer-experience word-of-mouth has been doing the top-of-funnel work for a decade.
 
 **The buyer archetype.**
 - 2-50 person startup, post-seed, often series A
@@ -25,10 +25,10 @@ The Funded Startups segment at Stripe is the band of companies that have raised 
 **The appraisal pattern this archetype runs.**
 - **Relevance:** does this conversation reduce my time-to-payments-working, or add to it?
 - **Threat:** is the sales process going to slow my product velocity?
-- **Credibility:** does the AE on the call actually know what `payment_intent.succeeded` looks like in the webhook payload, or are they running a script?
+- **Credibility:** does the salesperson on the call actually know what `payment_intent.succeeded` looks like in the webhook payload, or are they running a script?
 - **Effort:** can the integration questions get resolved in a single 30-minute call, or is this going to be a four-touch cycle?
 
-**The implication.** This buyer is *not* the standard B2B SaaS buyer. They don't want a discovery call to "understand their business." They want the AE to (a) accept they already understand their business, (b) name the specific Stripe surface they should be on (Payments, Connect, Tax, Billing, Atlas, Treasury), (c) flag the three integration gotchas their architecture will hit in the next 90 days, (d) get out of the way. The AE-seat that matches this buyer's appraisal pattern is a **technical pre-sales role disguised as an AE seat.**
+**The implication.** This buyer is *not* the standard B2B SaaS buyer. They don't want a discovery call to "understand their business." They want the salesperson to (a) accept they already understand their business, (b) name the specific Stripe surface they should be on (Payments, Connect, Tax, Billing, Atlas, Treasury), (c) flag the three integration gotchas their architecture will hit in the next 90 days, (d) get out of the way. That is closer to technical help than to selling.
 
 ---
 
@@ -37,11 +37,11 @@ The Funded Startups segment at Stripe is the band of companies that have raised 
 Stripe's published pricing on the developer-tier products is famously transparent: 2.9% + 30¢ per successful card charge in the US, +0.5% for international cards, etc. The Funded Startups motion runs above this default tier — startups doing meaningful volume can negotiate custom pricing, premium support, and dedicated solutions architecture.
 
 **What the pricing structure tells me.**
-1. The headline 2.9% is anchor-pricing, not target-pricing. The Funded Startups AE's commercial work happens above the default tier, negotiating bespoke rate cards for companies with enough volume to make it worth Stripe's underwriting team's time.
-2. The fee structure is volume-multiplicative, not seat-multiplicative. Deals scale with the customer's revenue, not their headcount. This shifts the AE's qualification work from "how many people will use this" to "what's your projected GTV / GMV trajectory over the next 18 months."
-3. The expansion vector is **product-surface, not seat-count.** A customer on Payments only is a smaller deal than a customer on Payments + Tax + Billing + Connect. The AE's account-growth motion is helping the customer adopt additional Stripe products as their needs scale.
+1. The headline 2.9% is anchor-pricing, not target-pricing. The sales team's commercial work happens above the default tier, negotiating bespoke rate cards for companies with enough volume to make it worth Stripe's underwriting team's time.
+2. The fee structure is volume-multiplicative, not seat-multiplicative. Deals scale with the customer's revenue, not their headcount. This shifts the salesperson's qualification work from "how many people will use this" to "what's your projected GTV / GMV trajectory over the next 18 months."
+3. The expansion vector is **product-surface, not seat-count.** A customer on Payments only is a smaller deal than a customer on Payments + Tax + Billing + Connect. The salesperson's account-growth motion is helping the customer adopt additional Stripe products as their needs scale.
 
-**The deal architecture implication.** A Funded Startups AE's quota is most likely a blend of new-logo activation (acquiring customers above a threshold) and product-attach (existing customers adopting additional surfaces). The seat's commercial leverage is highest in the second motion — Stripe's expansion-revenue dynamics are well documented.
+**The deal architecture implication.** My guess is that the bigger payoff comes after the first sale, when a customer who started with Payments adds Tax, Billing or Connect.
 
 ---
 
@@ -69,21 +69,21 @@ Stripe's external messaging is, sentence-for-sentence, the highest-quality writi
 
 ## Where Stripe is winning publicly
 
-1. **The developer-experience moat is durable.** Square / Adyen / Braintree / Checkout.com all have credible product alternatives at the high end. None of them have closed the developer-experience gap. The cost of switching off Stripe at any volume is dominated by re-implementation cost, not by fee differential. The Funded Startups AE's job is partly to make sure the customer's first integration is on Stripe rather than on a competitor — once the integration is in production, the deal is structurally Stripe's.
+1. **The developer-experience moat is durable.** Square / Adyen / Braintree / Checkout.com all have credible product alternatives at the high end. None of them have closed the developer-experience gap. The cost of switching off Stripe at any volume is dominated by re-implementation cost, not by fee differential. So the first integration matters most. Once the integration is in production, the deal is structurally Stripe's.
 
-2. **The product-suite cross-sell is structurally sound.** Tax, Billing, Connect, Treasury, and Atlas are individually well-positioned and collectively a coherent stack. The compound product motion (Stripe-as-financial-OS) is hard for competitors to match. The AE who can identify which non-Payments products a customer should be on can grow accounts faster than any competing AE in the category.
+2. **The product-suite cross-sell is structurally sound.** Tax, Billing, Connect, Treasury, and Atlas are individually well-positioned and collectively a coherent stack. The compound product motion (Stripe-as-financial-OS) is hard for competitors to match. Knowing which of the other products a customer needs next is how an account grows.
 
-3. **The Funded Startups motion specifically targets buyers who will be Stripe enterprise customers in 5 years.** This is the highest-leverage acquisition seat in the company — the time-decay of customer lifetime value runs in the company's favor for every Funded Startup acquired today.
+3. **The Funded Startups motion specifically targets buyers who will be Stripe enterprise customers in 5 years.** A startup that grows brings its payments with it.
 
 ---
 
 ## Where Stripe is vulnerable
 
-1. **AI-payments is genuinely contested.** The AI-tooling category has its own emerging payments stack (LLM-API billing, agent-mediated commerce, usage-based pricing with non-trivial complexity). Stripe is well-positioned but not unambiguously winning. The Funded Startups AE selling to AI-native startups is doing competitive work against Lago and Orb (usage-based billing) and against the AI labs' own internal billing stacks. The competitive frame here is "Stripe Billing is good enough that you should not rebuild it" — but the AE has to be ready to make that argument on the merits, not on brand inertia.
+1. **AI-payments is genuinely contested.** The AI-tooling category has its own emerging payments stack (LLM-API billing, agent-mediated commerce, usage-based pricing with non-trivial complexity). Stripe is well-positioned but not unambiguously winning. Selling to AI startups means competing with Lago and Orb (usage-based billing) and against the AI labs' own internal billing stacks. The competitive frame here is "Stripe Billing is good enough that you should not rebuild it", and that has to be argued on the merits.
 
-2. **The international-payments stack is uneven.** Stripe's domestic-US developer experience is exceptional; the international experience (especially in LATAM, India, MENA) is weaker than the US-domestic experience but is the segment where Funded Startups in those geographies are increasingly being founded. An AE who can defend Stripe's international roadmap convincingly will win more international-startup deals than a generalist AE.
+2. **The international-payments stack is uneven.** Stripe's domestic-US developer experience is exceptional; the international experience (especially in LATAM, India, MENA) is weaker than the US-domestic experience but is the segment where Funded Startups in those geographies are increasingly being founded.
 
-The two vulnerabilities above are both correctable — Stripe has the engineering muscle to close each gap — but the Funded Startups AE seat is the field-facing role that has to manage them in the meantime.
+Stripe has the engineers to close both gaps. Until it does, whoever is talking to customers has to explain them.
 
 ---
 
@@ -95,4 +95,4 @@ Written from public information in mid-2026. I don't know the company's real dea
 
 Stripe's pricing page now recommends Metronome for usage-based billing and sells it as a Stripe product. I had listed it as a competitor, so I took it out. The standard US card rate is still 2.9% + 30¢.
 
-The buyer descriptions and quota comments are my reasoning. I had no source inside the company.
+The buyer descriptions and deal comments are my reasoning. I had no source inside the company.

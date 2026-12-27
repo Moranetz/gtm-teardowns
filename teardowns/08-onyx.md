@@ -13,12 +13,12 @@ Twenty thousand GitHub stars, a one-line self-host script, Ramp answering
 raised, twenty people, zero salespeople. The commission structure (15% of
 new ARR, to 22.5% with overages) says the founders know exactly what they're
 buying: someone to convert an open-source install base into contracts. The
-question the posting doesn't answer is *which* installs, and that is where
-the seat is won or lost.
+question the job ad doesn't answer is *which* installs, and that is what
+decides whether this works.
 
 ## The asymmetric move: the repo is the territory
 
-A closed-source AE buys intent data. Onyx's intent data is public and
+A closed-source competitor buys intent data. Onyx's intent data is public and
 self-reporting: every GitHub issue, discussion thread, and community
 question is a company telling you they run Onyx in production — and *what
 stage* they've reached. The tells are graded (these questions
@@ -44,7 +44,7 @@ claims that aggressive invite a "prove it" from every technical buyer. So
 productize the proof: the standard POC is *reproducing the leaderboard on
 the prospect's own corpus* — their 99 questions, their docs, scored the
 same way. ML founders built this company (Alation NLP; transformers work);
-an AE who closes with evals instead of slideware sells the way the
+a seller who closes with evals instead of slideware sells the way the
 founders think, and turns the riskiest part of the deal (does it work on
 OUR mess?) into the close itself.
 
@@ -63,8 +63,8 @@ OUR mess?) into the close itself.
 
 1. **The license line takes work to find.** What exactly does a self-hoster not get? I first wrote that this was invisible, which was wrong. The repository's license puts the paid code in its own "ee" folders, and the pricing page lists what each plan adds. A buyer still has to read both.
 2. **Netflix is in the job post but not on the site.** Logo rights asymmetry
-   is normal, but the AE should know precisely which names are usable in
-   which rooms before the first deck goes out.
+   is normal, but sales should know exactly which names it can use, and where,
+   before the first deck goes out.
 3. **The benchmark invites methodology attacks.** 99 questions, self-scored.
    The eval-as-POC motion (above) is also the defense: stop defending the
    public number, start generating the prospect's own.

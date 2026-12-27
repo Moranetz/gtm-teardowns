@@ -22,7 +22,7 @@ Who buys, at what stage, with what stack already in place.
 **The appraisal pattern this archetype runs.**
 - **Relevance:** does this replace what I have, or stack on top?
 - **Threat:** what does deploying it cost me in time and risk?
-- **Credibility:** does the AE understand my actual problem?
+- **Credibility:** does the salesperson understand my actual problem?
 - **Effort:** how long is this cycle going to take me?
 
 **The implication.** One paragraph: what kind of seller wins this buyer, and why.
@@ -31,7 +31,7 @@ Who buys, at what stage, with what stack already in place.
 
 ## Pricing-model analysis
 
-What's public, what the structure implies about deal size, cycle length, expansion mechanics, and where the quota actually lives. Numbered observations, each ending in a commercial implication.
+What's public, what the structure implies about deal size, cycle length, expansion mechanics, and where the money is made. Numbered observations, each ending in a commercial implication.
 
 ---
 

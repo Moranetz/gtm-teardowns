@@ -9,8 +9,8 @@
 ## The situation, stated plainly
 
 Five hundred customers, $27B in projects processed, profitable for two
-years, and an inbound-and-referral machine the posting explicitly says to
-maintain, not fix. The seat exists for one sentence in the job ad: outbound
+years, and an inbound-and-referral machine the job ad says to
+maintain, not fix. The new hire is there for one thing: outbound
 into *new segments*. So the entire question is targeting — and construction
 is the rare industry where the targeting data is lying in public view.
 
@@ -49,11 +49,11 @@ behind every send.
 **The AI story is ahead of the shipped surface.** The category line is "AI
 Financial Operations," but the AI products (Agent Builder, AI Analytics)
 are marked coming soon; the shipped, proven core is sync + AP automation.
-Every AI-curious buyer in 2026 will ask to see the AI; the AE who demos
-roadmap loses trust in a market that has been burned by construction-tech
-vaporware for decades. Day-one discipline: sell what's shipped and
-quantified, position AI as the compounding roadmap — and push internally
-for one real Agent Builder case study before leading with it.
+Every AI-curious buyer in 2026 will ask to see the AI; a seller who demos
+the roadmap loses trust in a market that has been burned by construction-tech
+vaporware for decades. I'd sell what's shipped and
+measured, and wait for one real Agent Builder case study before leading
+with the AI.
 
 ## What this teardown is not
 

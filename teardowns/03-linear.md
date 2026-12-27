@@ -12,7 +12,7 @@ Linear is the project-tracking and software-development platform that displaced 
 
 ## Who buys: Mid-Market and Enterprise
 
-Linear started product-led, expanding from individual developers to small teams to engineering organizations through team-led adoption. The Mid-Market and Enterprise AE seats are now the surface where Linear converts those team-led footholds into company-wide enterprise contracts.
+Linear started product-led, expanding from individual developers to small teams to engineering organizations through team-led adoption. The sales team's work is to turn those footholds into company-wide contracts.
 
 **The buyer archetype.**
 - 200-5,000 person company, often Series C or later
@@ -23,10 +23,10 @@ Linear started product-led, expanding from individual developers to small teams 
 **The appraisal pattern this archetype runs.**
 - **Relevance:** does this expansion conversation match where my best engineering teams already want to go?
 - **Threat:** what does the Jira migration cost — both in implementation work and in the political cost of telling Jira-fans they're moving to Linear?
-- **Credibility:** does the AE understand my engineering org's actual workflow, or are they running a generic project-management pitch?
+- **Credibility:** does the salesperson understand my engineering org's actual workflow, or are they running a generic project-management pitch?
 - **Effort:** is the procurement cycle, security review, and SSO/SCIM provisioning all going to land in the same quarter, or am I signing up for a 9-month rollout?
 
-**The implication.** The Linear Enterprise AE is selling a **taste-led expansion** disguised as a project-management contract. The actual buying decision is being driven by the company's strongest engineering teams pulling the rest of the org with them. The AE's job is to (a) identify the strongest-pull internal champions, (b) reduce the procurement / IT / security friction to the absolute minimum, and (c) make the case that company-wide standardization on Linear is the obvious move rather than a controversial one. The most successful Linear AEs operate as **expansion architects**, not as new-logo hunters.
+**The implication.** Linear's sales team is selling a **taste-led expansion** disguised as a project-management contract. The actual buying decision is being driven by the company's strongest engineering teams pulling the rest of the org with them. The work is to (a) identify the strongest-pull internal champions, (b) reduce the procurement / IT / security friction to the absolute minimum, and (c) make the case that company-wide standardization on Linear is the obvious move rather than a controversial one. That is mostly expanding inside companies that already use it.
 
 ---
 
@@ -36,13 +36,13 @@ Linear publishes per-seat pricing: Free, Basic at $10 and Business at $16 per us
 
 **What the pricing structure tells me.**
 
-1. **The free + paid-tier funnel is doing serious top-of-funnel work.** Individual developers adopt Linear on the free tier, small teams adopt the Basic tier, and the AE seat is closing the conversion from "we have 3 teams on Linear" to "we are standardizing on Linear company-wide." The AE's commercial work is mostly downstream of product-led adoption.
+1. **The free + paid-tier funnel is doing serious top-of-funnel work.** Individual developers adopt Linear on the free tier, small teams adopt the Basic tier, and sales closes the move from "we have 3 teams on Linear" to "we are standardizing on Linear company-wide." Selling is mostly downstream of product-led adoption.
 
 2. **The per-seat model creates predictable expansion mechanics.** Headcount growth in customer companies produces natural seat-count expansion. Customer-success motion on existing accounts is structurally a high-leverage activity.
 
-3. **The Enterprise-tier feature gates (SSO, SCIM, audit logging, advanced permissions) are the standard B2B-procurement security gates.** These are the gates IT and security teams require to approve company-wide deployment. The AE's commercial conversation often hinges on the IT-and-security team's sign-off cycle, not on the engineering team's preference (which is already pro-Linear by the time the AE is in the deal).
+3. **The Enterprise-tier feature gates (SSO, SCIM, audit logging, advanced permissions) are the standard B2B-procurement security gates.** These are the gates IT and security teams require to approve company-wide deployment. The sale often hinges on the IT-and-security team's sign-off cycle, not on the engineering team's preference (which is already pro-Linear by the time sales gets involved).
 
-**The deal architecture implication.** My guess is that these deals are five- to six-figure annual contracts that take three to six months. I don't have a source for either. The motion is **expansion-led**, not new-logo-led — the AE inherits engineering-team adoption and converts it to company-wide commitment. The strongest AEs at Linear function as **rollout managers** in the commercial conversation: they understand the IT/security/procurement gates and the engineering-org political dynamics well enough to navigate both at once.
+**The deal architecture implication.** My guess is that these deals are five- to six-figure annual contracts that take three to six months. I don't have a source for either. The motion is **expansion-led**, because the engineers have already adopted it. Selling it company-wide looks a lot like managing a rollout: getting through IT, security and procurement while keeping the engineers on side.
 
 ---
 
@@ -72,7 +72,7 @@ Linear's external messaging is, alongside Stripe's, among the highest-quality wr
 
 1. **The opinionated-design moat is genuinely difficult to copy.** Linear is not "Jira but prettier." It is a structurally different opinion about how software work should be tracked — issue-first, cycle-first, keyboard-first. Competitors who copy the visual design (and there have been several) miss the underlying philosophy and end up shipping inferior products. The opinion is the moat.
 
-2. **The product-led growth flywheel is healthy.** Individual developers adopt Linear on personal projects, recommend it to their teams, recommend it at their next company. The flywheel is multi-year-compounding and is producing the team-level adoption the AE seat then converts to enterprise contracts.
+2. **The product-led growth flywheel is healthy.** Individual developers adopt Linear on personal projects, recommend it to their teams, recommend it at their next company. The flywheel is multi-year-compounding and is producing the team-level adoption that later becomes enterprise contracts.
 
 3. **The company hires for taste, not for resume.** Linear's hiring pattern (publicly observable through their team page and the company's engineering blog) is unusually heavy on operators who have taste-driven track records. This pattern signals long-term seriousness about the brand voice and product quality that Linear's commercial position depends on.
 
@@ -80,9 +80,9 @@ Linear's external messaging is, alongside Stripe's, among the highest-quality wr
 
 ## Where Linear is vulnerable
 
-1. **The Jira incumbent is sticky in enterprise.** Despite Linear's product superiority, Jira has 15+ years of enterprise procurement penetration, integration depth, and IT-team familiarity. The Enterprise AE selling against Jira is selling against switching cost, not against feature superiority. The "we already have Jira" objection is the single hardest objection in the AE's matrix and requires the kind of structural mitigation the [objection-handling matrix](https://github.com/Moranetz/ae-playbook/blob/main/closing/objection-matrix.md) treats explicitly (status-quo bias plus switching-cost appraisal).
+1. **The Jira incumbent is sticky in enterprise.** Despite Linear's product superiority, Jira has 15+ years of enterprise procurement penetration, integration depth, and IT-team familiarity. The real competitor is the cost of switching. "We already have Jira" is probably the hardest objection Linear hears.
 
-2. **The "all of project management" expansion is non-trivial.** Linear started in engineering and is expanding to product, design, and adjacent functions. The expansion is going well but is not yet unambiguous — engineering teams are clear-yes, product teams are mixed, marketing/sales teams are early-yes-with-friction. Mid-Market and Enterprise deals increasingly depend on the buyer's confidence that Linear works for *more than just engineering*, and the AE has to navigate this with appropriate honesty (Linear is better at engineering than at adjacent functions; trying to oversell adjacency damages credibility).
+2. **The "all of project management" expansion is non-trivial.** Linear started in engineering and is expanding to product, design, and adjacent functions. The expansion is going well but is not yet unambiguous — engineering teams are clear-yes, product teams are mixed, marketing/sales teams are early-yes-with-friction. Mid-Market and Enterprise deals increasingly depend on the buyer's confidence that Linear works for *more than just engineering*, and Linear is still better for engineering than for the teams around it. Overselling that costs trust.
 
 ---
 

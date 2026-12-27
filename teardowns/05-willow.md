@@ -1,8 +1,8 @@
 # Willow's first enterprise motion
 
 > A one-page look at how Willow could sell, by Marion Moranetz.
-> Built from public surfaces — willowvoice.com, the pricing page, the YC
-> posting (live 2026-06-11). Where I'm inferring I say so. No inside data;
+> Built from public surfaces — willowvoice.com, the pricing page, its YC
+> job ad (live 2026-06-11). Where I'm inferring I say so. No inside data;
 > this is how it looks from outside.
 
 ---
@@ -10,28 +10,26 @@
 ## The situation, stated plainly
 
 Fifty thousand individual users, organic footholds inside Uber and Gusto,
-and a posting that already knows the playbook it wants: usage-scored
-accounts, champion enablement, land-and-expand. That self-awareness is rare
-and it raises the bar — a candidate who recites the posting back adds
-nothing. So here is what the posting doesn't say.
+and a job ad that already describes the plan: score accounts by usage, help
+the people who like it, and grow from there. Here is what the ad leaves out.
 
 ## The asymmetric move: the security review is the outbound
 
 Look at what Willow actually is, from an IT director's chair: employees
 speaking emails, Slack messages, legal notes, and health information into a
 third-party transcription service — on personal $12/month cards, invisible
-to procurement. Your own pricing page gates SOC 2 behind the enterprise
-tier. Put those together and every shadow-IT cluster in your usage data is
+to procurement. Willow's pricing page gates SOC 2 behind the enterprise
+tier. Put those together and every shadow-IT cluster in its usage data is
 not just an expansion signal. It is a compliance event the company hasn't
 noticed yet.
 
-Most AEs would treat the security review as the obstacle at the end of the
+Most salespeople would treat the security review as the obstacle at the end of the
 deal. At Willow it should be the first touch: "You have 40 employees
 dictating company communications through us today. Here is the SOC 2 path
 that makes that okay." That is not fear-selling — it is true, it is urgent,
 and the alternative (IT discovers it in a DLP audit and bans the tool) is
 worse for everyone including the users. The deal starts as risk containment
-and closes as a productivity contract. The usage-scoring system the posting
+and closes as a productivity contract. The usage-scoring system the job ad
 asks for should rank accounts by *unmanaged-seat density*, not just seat
 count — that is the compelling-event variable.
 
@@ -56,8 +54,8 @@ convert to floor-wide expansion later.
    text, "works anywhere"), not an abstraction. Five-times-faster is a
    testable claim, and testable claims close.
 3. **The posting names the CEO and invites direct email.** A company that
-   screens for proactivity by design will tolerate an AE who creates
-   compelling events rather than waiting for them.
+   screens for proactivity by design will probably accept a seller who gives
+   buyers a reason to act now.
 
 ## The gap I see
 

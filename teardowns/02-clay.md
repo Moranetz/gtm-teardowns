@@ -12,11 +12,11 @@ Clay is the data-enrichment and outbound-research platform that lets a GTM team 
 
 ## Who buys: Mid-Market and Strategic
 
-Clay's customer base spans series-A startups (often founder-led GTM) through enterprise (50+ AE teams running coordinated outbound). The Mid-Market and Strategic AE seats sit on the upper-segment side of that range — companies with named RevOps leaders, multi-AE teams, and outbound budgets in the six-figure-annual range.
+Clay's customer base spans series-A startups (often founder-led GTM) through enterprise (sales teams of 50 or more running coordinated outbound). This study looks at the upper end of that range: companies with named RevOps leaders, several salespeople, and outbound budgets in the six-figure-annual range.
 
 **The buyer archetype.**
 - 100-1,000 person company, often Series B+
-- Has a head of sales, a head of RevOps, and an SDR + AE structure
+- Has a head of sales, a head of RevOps, and separate people for finding leads and closing deals
 - Currently piecing together outbound enrichment through some combination of ZoomInfo, Apollo, Clearbit, custom Python scripts, manual SDR work
 - Frustrated by the data-quality cost of the current setup but unsure if Clay is the *whole* solution or just one more tool in the stack
 - Increasingly aware that competitors are using Clay to differentiate their outbound motion
@@ -24,26 +24,26 @@ Clay's customer base spans series-A startups (often founder-led GTM) through ent
 **The appraisal pattern this archetype runs.**
 - **Relevance:** does Clay actually replace [INCUMBENT STACK], or is it another tool we add on top?
 - **Threat:** how much RevOps work do we have to do to deploy it? Is the integration path real?
-- **Credibility:** does the AE understand the difference between a data-enrichment problem and a workflow-orchestration problem? Most vendors blur these.
+- **Credibility:** does the salesperson understand the difference between a data-enrichment problem and a workflow-orchestration problem? Most vendors blur these.
 - **Effort:** is the procurement cycle going to be 6 months or 8 weeks?
 
-**The implication.** The Mid-Market / Strategic Clay buyer is uncommonly **methodology-curious.** They want to talk about *how* Clay's approach is different, not just *what* it costs. The AE who can hold a substantive technical conversation about data-enrichment-as-workflow versus data-enrichment-as-database wins more deals than the AE who runs a standard discovery cycle. Clay's own marketing implicitly screens for this kind of buyer — the buyers who are not methodology-curious self-select to ZoomInfo and Apollo.
+**The implication.** The Mid-Market / Strategic Clay buyer is uncommonly **methodology-curious.** They want to talk about *how* Clay's approach is different, not just *what* it costs. A real technical conversation about enrichment as a workflow, compared with enrichment as a database, should do better with them than a standard discovery call. Clay's own marketing implicitly screens for this kind of buyer — the buyers who are not methodology-curious self-select to ZoomInfo and Apollo.
 
 ---
 
 ## Pricing-model analysis
 
-Clay publishes tiered pricing (Free, Launch, Growth, Enterprise), with limits on actions, data credits and features. Public pricing tops out below $1k/month on the visible tier; enterprise pricing is custom and reportedly scales meaningfully above that for multi-AE teams.
+Clay publishes tiered pricing (Free, Launch, Growth, Enterprise), with limits on actions, data credits and features. Public pricing tops out below $1k/month on the visible tier; enterprise pricing is custom and reportedly scales meaningfully above that for larger sales teams.
 
 **What the pricing structure tells me.**
 
-1. **The headline self-serve tier is a wedge product, not the target deal.** Clay's commercial center of gravity is in custom enterprise contracts with 5+ seat counts and substantial credit allocations. The AE seat's quota is almost certainly weighted toward the bespoke contracts, not the self-serve conversions.
+1. **The headline self-serve tier is a wedge product, not the target deal.** Clay's commercial center of gravity is in custom enterprise contracts with 5+ seat counts and substantial credit allocations. I'd expect the sales team to spend its time on those contracts and leave self-serve to run itself.
 
 2. **The credit-allocation model creates expansion pressure.** Customers pay for enrichment credits; high-velocity outbound teams consume credits faster than the headline tier allocates. This is a structurally good expansion vector — customer success at the platform produces natural pricing-escalation conversations.
 
 3. **The integration tier-gating is a sophisticated commercial move.** The most powerful Clay workflows depend on integration access (specifically the LinkedIn-related integrations and certain third-party data sources). Tier-gating these creates clear upgrade triggers when a customer's workflows mature beyond the lower tier's reach.
 
-**The deal architecture implication.** My guess is that these deals are four- to six-figure annual contracts that take two to four months. I don't have a source for either. The motion is consultative — the AE is partly a workflow consultant, helping the buyer design the outbound architecture that maps to their go-to-market. The strongest AEs at Clay function as outbound-architecture co-designers, not as software vendors.
+**The deal architecture implication.** My guess is that these deals are four- to six-figure annual contracts that take two to four months. I don't have a source for either. The sale is part consulting, because the buyer needs help designing how their outbound will work.
 
 ---
 
@@ -65,7 +65,7 @@ Clay's external messaging is among the most distinctive in the sales-tooling cat
 
 2. **The pricing page is more transactional than the rest of the messaging deserves.** Clay's substantive value is workflow-architectural; the pricing page is feature-checklist-shaped. A pricing page that named the *types of outbound motion* each tier supports (rather than the seat-count limit) would be more honest to Clay's actual value proposition.
 
-3. **The "why Clay vs. [competitor]" comparison is implicit but not surfaced.** Clay's competitive position against ZoomInfo / Apollo / Clearbit is strong but not made explicit anywhere in the public surface. The Strategic AE has to construct the comparison from scratch in every conversation; a public comparative messaging surface would reduce that work meaningfully.
+3. **The "why Clay vs. [competitor]" comparison is implicit but not surfaced.** Clay's competitive position against ZoomInfo / Apollo / Clearbit is strong but not made explicit anywhere in the public surface. Whoever is selling has to construct the comparison from scratch in every conversation; a public comparative messaging surface would reduce that work meaningfully.
 
 ---
 
@@ -81,9 +81,9 @@ Clay's external messaging is among the most distinctive in the sales-tooling cat
 
 ## Where Clay is vulnerable
 
-1. **The category-education burden is real.** Clay is selling into a category that mostly doesn't exist yet. Buyers default to thinking of Clay as a ZoomInfo alternative, which is a frame Clay loses on (because ZoomInfo wins the database-shape comparison). The AE's first job in every deal is **frame-shifting the buyer from "data tool" to "workflow tool."** This is exhausting work, and AEs who can't carry the frame-shift consistently lose deals to incumbents.
+1. **The category-education burden is real.** Clay is selling into a category that mostly doesn't exist yet. Buyers default to thinking of Clay as a ZoomInfo alternative, which is a frame Clay loses on (because ZoomInfo wins the database-shape comparison). The first job in every deal is **frame-shifting the buyer from "data tool" to "workflow tool."** If that shift doesn't happen, the deal goes to the incumbent.
 
-2. **The implementation curve is non-trivial.** Clay's most powerful workflows require non-trivial setup — chained columns, conditional logic, integration configuration. Customers who deploy Clay without the right setup investment underuse it dramatically, which then surfaces in renewal conversations as "we never really got value." This is a structurally fixable problem (customer success, more templates, better onboarding) but it's a present-tense risk the new-business AE has to be honest about. AEs who oversell the time-to-value end up with churning customers; AEs who undersell it lose deals to competitors who oversell time-to-value. The honest version is to say how long setup takes and how many hours a week the customer has to give it.
+2. **The implementation curve is non-trivial.** Clay's most powerful workflows require non-trivial setup — chained columns, conditional logic, integration configuration. Customers who deploy Clay without the right setup investment underuse it dramatically, which then surfaces in renewal conversations as "we never really got value." This is a structurally fixable problem (customer success, more templates, better onboarding) but it's a present-tense risk the seller has to be honest about. Promise results too soon and customers leave. Be blunt about the setup and some will go to a competitor who wasn't. The honest version is to say how long setup takes and how many hours a week the customer has to give it.
 
 ---
 
