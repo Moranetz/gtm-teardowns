@@ -20,14 +20,18 @@ Agave's product is ERP-shaped: fifteen named integrations (Sage 100/300/
 Intacct, Viewpoint Vista/Spectrum, Foundation, CMiC, QuickBooks, Procore,
 Autodesk Build…). Each ERP defines a micro-segment with its own
 reconciliation pain and its own vocabulary. And contractors publish their
-stack constantly. Take a made-up example: an ad for a staff accountant that asks
-for Sage 300 experience. That is a general contractor announcing (a) which ERP they run, (b) that
-the back office is strained enough to hire, and (c) the budget moment. Real ads
-are messier: some list several systems, and recruiters often leave out who
-the employer is. A hiring feed filtered by ERP keyword is an intent database no sales-intel
-tool sells: outbound lands as "you run Sage 300 with Procore — here is the
-exact double-entry pain we erase," written in the prospect's own system
-names, timed to the week they're feeling it. Permit filings and lien
+stack constantly. In September 2026, [Contegra Construction advertised for a project
+accountant](https://contegracc.com/construction-project-accountant/) on its own site. Experience with Vista is
+required, and Procore is preferred. Agave connects both. From one public page you have the
+contractor's name, the two systems it runs, and the fact that it's hiring someone to keep
+job costs straight between them. Whether that person's work hurts enough to pay for is a
+guess until somebody asks. Most ads are messier: some list several systems, and recruiters
+often leave out who the employer is.
+
+The data itself is no secret. [TheirStack](https://theirstack.com/en) already sells company tech stacks read
+from job posts. What Agave can add is knowing what goes wrong between two particular
+systems, so the first line can be "you run Vista with Procore, and here is the double entry
+that causes," sent the week the ad goes up. Permit filings and lien
 calendars layer a second timing signal on top (new project = new job-cost
 and compliance load). Segment expansion stops being a geography or
 size question and becomes an ERP-by-ERP campaign plan with public data
