@@ -28,7 +28,16 @@ Before you buy a tool or write a sequence:
 3. Talk to people at both. Ask what they did about the problem last time, and what it cost them.
 4. If both groups say the same thing, the signal tells you nothing. Drop it, even if it was clever.
 
-Twenty conversations won't prove a signal works. They're enough to notice a bad one early. Even a useless signal can look good: if half of all companies have the problem anyway, your ten will come out ahead by three or more about one time in eight, by luck. Being ahead by five happens about one time in fifty.
+Twenty conversations won't prove a signal works. They're enough to notice a bad one early. Even a useless signal can look good: if half of all companies have the problem anyway, your ten will come out ahead by three or more about one time in eight, by luck. Being ahead by five happens about one time in fifty. So before you believe it, look for a gap this big:
+
+| Of the ten without the sign, this many have the problem | You'd want at least this many of the ten with it |
+|---|---|
+| 0 | 4 |
+| 1 | 6 |
+| 2 | 7 |
+| 3 | 8 |
+
+A useless sign clears that bar less than one time in twenty, as long as you decide on ten and ten first and don't stop early because it's going well.
 
 "Send me some information" isn't a yes. Count people who paid, sent you something or agreed to a day.
 
