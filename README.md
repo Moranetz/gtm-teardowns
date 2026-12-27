@@ -22,7 +22,7 @@ By Marion Moranetz, [github.com/Moranetz](https://github.com/Moranetz)
 | [Clay](teardowns/02-clay.md) | A new category that buyers mistake for an old one |
 | [Linear](teardowns/03-linear.md) | Moving a tool engineers love into larger companies |
 
-The studies were checked against the companies' own sites in December 2026, and each one ends with what had changed. Six also had something wrong from the start, usually because a page had been missed. Those are corrected and marked. If you work at one of these companies and something is still off, open an issue.
+The studies were checked against the companies' own sites in December 2026, and each one ends with what had changed. Most also had something wrong from the start, usually because I'd missed a page or said more than I could show. Those are corrected. If you work at one of these companies and something is still off, open an issue.
 
 To try this for your own company, start with [Find where your buyers give themselves away](FIND-YOUR-BUYERS.md). It has places to look, four questions that rule out a bad signal, and how my own signals held up. [TEMPLATE.md](TEMPLATE.md) is the outline I used for a full study.
 

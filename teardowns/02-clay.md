@@ -33,7 +33,7 @@ Clay's customer base spans series-A startups (often founder-led GTM) through ent
 
 ## Pricing-model analysis
 
-Clay publishes tiered pricing (Free, Launch, Growth, Enterprise), with limits on actions, data credits and features. Public pricing tops out below $1k/month on the visible tier; enterprise pricing is custom and reportedly scales meaningfully above that for larger sales teams.
+Clay publishes tiered pricing (Free, Launch, Growth, Enterprise), with limits on actions, data credits and features. Public pricing tops out below $1k/month on the visible tier; enterprise pricing is custom.
 
 **What the pricing structure tells me.**
 
@@ -75,7 +75,7 @@ Clay's external messaging is among the most distinctive in the sales-tooling cat
 
 2. **The community is a moat.** The template-sharing community produces both social proof and onboarding-acceleration. New customers can deploy Clay's most powerful workflows by copying templates from the community rather than building from scratch. This collapses time-to-value, which is the metric Mid-Market and Strategic buyers care about most.
 
-3. **The hiring pattern signals long-term seriousness.** Clay's public hiring (visible on their careers page, on LinkedIn, in podcast interviews) is heavy on senior GTM operators, senior product, and senior research. The pattern signals a company building for a category-defining outcome, not for a near-term exit. Funded-startup buyers read this signal and weight Clay accordingly.
+3. **Customers publish how they use it.** Someone deciding whether to buy can look at another team's workflow before a sales call.
 
 ---
 

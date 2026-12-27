@@ -41,6 +41,6 @@ I haven't tested any of these on a buyer. In December 2026 I only checked whethe
 | [Agave](teardowns/09-agave.md) | Accounting ads that name a system Agave connects to | The ads still do it. Many hide the employer, which fails question 1, but [some contractors post under their own name](https://contegracc.com/construction-project-accountant/) |
 | [Offstream](teardowns/04-offstream.md) | Carbon projects registered with no credits issued yet | Passes question 1: one registry's list names 26 biochar companies still waiting. Question 3 is open, because waiting is normal |
 | [Onyx](teardowns/08-onyx.md) | Users asking how to set up single sign-on | Wrong. That's in the free version, so it fails question 4 |
-| [Onyx](teardowns/08-onyx.md) | Users asking about permissions across departments | Better. That part is in the paid plan |
+| [Onyx](teardowns/08-onyx.md) | Users asking about permissions across departments | It's in the paid plan, but only eight outsiders have put it in a title, among 1,646 issues. Too few to build a list from |
 
 Willow's signal is different. It comes from the company's own usage data, so only Willow could act on it.

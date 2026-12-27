@@ -34,7 +34,7 @@ The Funded Startups segment at Stripe is the band of companies that have raised 
 
 ## Pricing-model analysis
 
-Stripe's published pricing on the developer-tier products is famously transparent: 2.9% + 30¢ per successful card charge in the US, +0.5% for international cards, etc. The Funded Startups motion runs above this default tier — startups doing meaningful volume can negotiate custom pricing, premium support, and dedicated solutions architecture.
+Stripe's published pricing on the developer-tier products is famously transparent: 2.9% + 30¢ per successful charge on a US card. The Funded Startups motion runs above this default tier — startups doing meaningful volume can negotiate custom pricing, premium support, and dedicated solutions architecture.
 
 **What the pricing structure tells me.**
 1. The headline 2.9% is anchor-pricing, not target-pricing. The sales team's commercial work happens above the default tier, negotiating bespoke rate cards for companies with enough volume to make it worth Stripe's underwriting team's time.
@@ -47,29 +47,27 @@ Stripe's published pricing on the developer-tier products is famously transparen
 
 ## Messaging teardown
 
-Stripe's external messaging is, sentence-for-sentence, the highest-quality writing in B2B software. The documentation is the marketing. The marketing is the documentation. There is almost no air-quote-marketing language anywhere on stripe.com.
+For a developer, Stripe's documentation does much of the selling. They can read exactly what they'd have to build before they talk to anyone.
 
 **What Stripe's messaging does right.**
 
-1. **Specificity over abstraction.** Stripe's product pages name what each product *does* in operational terms ("accept payments online" / "issue and manage credit cards" / "automate revenue recognition") instead of value-language ("transform your payments stack"). Specificity is the credibility-deposit Stripe makes with every page.
+1. **Some product pages open with the job.** "Get paid faster with Stripe Invoicing" and "Business banking and payments, together on Stripe" tell you what you'd be buying.
 
 2. **Developer voice without alienating the buyer.** Stripe's writing is technical enough that the developer reads it and stops looking for alternatives, but plain enough that the CFO reads it and can follow what's being committed to. This is a hard balance and almost everyone else in the category misses it.
 
-3. **The "first six words" discipline.** Every product page's first sentence describes the product in concrete operational terms within six words. Compare to the typical B2B SaaS first sentence ("Our best-in-class platform empowers teams to..."). Stripe's writing convention is what every B2B SaaS company says they aspire to and almost none of them execute.
+3. **It isn't consistent.** I first wrote that every product page describes the product in its first six words. In December I opened 14 of them. Several headings are only the product's name, and Billing opens with "Monetize faster", which is the kind of line I was praising Stripe for avoiding.
 
 **Where the messaging is doing the standard SaaS thing.**
 
-1. **The "use cases" section on most product pages is generic.** Pick almost any Stripe product page and the "use cases" subsection reads as if it were filled out by a content team rather than a product team. The specificity Stripe applies to the headline doesn't carry consistently into the use-case treatment.
+1. **The customer logos on the homepage do less work than they should.** Stripe's customer roster is among the best in software (Amazon, Shopify, Uber, Instacart, OpenAI, Anthropic, etc.). The homepage shows the logos but doesn't tell the story of *what each one specifically uses Stripe for.* A better-utilized customer roster would carry a one-line case-study per logo on the hover. The current treatment underuses the social-proof asset.
 
-2. **The customer logos on the homepage do less work than they should.** Stripe's customer roster is among the best in software (Amazon, Shopify, Uber, Instacart, OpenAI, Anthropic, etc.). The homepage shows the logos but doesn't tell the story of *what each one specifically uses Stripe for.* A better-utilized customer roster would carry a one-line case-study per logo on the hover. The current treatment underuses the social-proof asset.
-
-3. **The startup page is aimed at the very beginning.** Stripe has a startups page with a program for venture-backed companies "just getting started". (I first wrote that no such page existed. It did.) I didn't find a page that tells a Series A founder what they'd get beyond the standard rates.
+2. **The startup page is aimed at the very beginning.** Stripe has a startups page with a program for venture-backed companies "just getting started". (I first wrote that no such page existed. It did.) I didn't find a page that tells a Series A founder what they'd get beyond the standard rates.
 
 ---
 
 ## Where Stripe is winning publicly
 
-1. **The developer-experience moat is durable.** Square / Adyen / Braintree / Checkout.com all have credible product alternatives at the high end. None of them have closed the developer-experience gap. The cost of switching off Stripe at any volume is dominated by re-implementation cost, not by fee differential. So the first integration matters most. Once the integration is in production, the deal is structurally Stripe's.
+1. **The first integration matters most.** Once payments are running in production, leaving means rebuilding them, and I'd expect that to cost a small team more than a slightly lower fee would save.
 
 2. **The product-suite cross-sell is structurally sound.** Tax, Billing, Connect, Treasury, and Atlas are individually well-positioned and collectively a coherent stack. The compound product motion (Stripe-as-financial-OS) is hard for competitors to match. Knowing which of the other products a customer needs next is how an account grows.
 
@@ -81,9 +79,9 @@ Stripe's external messaging is, sentence-for-sentence, the highest-quality writi
 
 1. **AI-payments is genuinely contested.** The AI-tooling category has its own emerging payments stack (LLM-API billing, agent-mediated commerce, usage-based pricing with non-trivial complexity). Stripe is well-positioned but not unambiguously winning. Selling to AI startups means competing with Lago and Orb (usage-based billing) and against the AI labs' own internal billing stacks. The competitive frame here is "Stripe Billing is good enough that you should not rebuild it", and that has to be argued on the merits.
 
-2. **The international-payments stack is uneven.** Stripe's domestic-US developer experience is exceptional; the international experience (especially in LATAM, India, MENA) is weaker than the US-domestic experience but is the segment where Funded Startups in those geographies are increasingly being founded.
+2. **The headline rate is a US rate.** A founder whose customers are mostly abroad has to work out the real cost from the smaller print. That's a question to answer before they ask it.
 
-Stripe has the engineers to close both gaps. Until it does, whoever is talking to customers has to explain them.
+Whoever is talking to customers should be ready for both.
 
 ---
 

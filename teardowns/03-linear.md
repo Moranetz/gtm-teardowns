@@ -72,9 +72,9 @@ Linear's external messaging is, alongside Stripe's, among the highest-quality wr
 
 1. **The opinionated-design moat is genuinely difficult to copy.** Linear is not "Jira but prettier." It is a structurally different opinion about how software work should be tracked — issue-first, cycle-first, keyboard-first. Competitors who copy the visual design (and there have been several) miss the underlying philosophy and end up shipping inferior products. The opinion is the moat.
 
-2. **The product-led growth flywheel is healthy.** Individual developers adopt Linear on personal projects, recommend it to their teams, recommend it at their next company. The flywheel is multi-year-compounding and is producing the team-level adoption that later becomes enterprise contracts.
+2. **It can spread without a salesperson.** The free plan has no limit on members, so one team can start using Linear before anyone in procurement hears about it.
 
-3. **The company hires for taste, not for resume.** Linear's hiring pattern (publicly observable through their team page and the company's engineering blog) is unusually heavy on operators who have taste-driven track records. This pattern signals long-term seriousness about the brand voice and product quality that Linear's commercial position depends on.
+3. **The upgrade has an obvious trigger.** The free plan stops at two teams and 250 issues, so the limits arrive about when a tool starts to matter.
 
 ---
 
@@ -82,7 +82,7 @@ Linear's external messaging is, alongside Stripe's, among the highest-quality wr
 
 1. **The Jira incumbent is sticky in enterprise.** Despite Linear's product superiority, Jira has 15+ years of enterprise procurement penetration, integration depth, and IT-team familiarity. The real competitor is the cost of switching. "We already have Jira" is probably the hardest objection Linear hears.
 
-2. **The "all of project management" expansion is non-trivial.** Linear started in engineering and is expanding to product, design, and adjacent functions. The expansion is going well but is not yet unambiguous — engineering teams are clear-yes, product teams are mixed, marketing/sales teams are early-yes-with-friction. Mid-Market and Enterprise deals increasingly depend on the buyer's confidence that Linear works for *more than just engineering*, and Linear is still better for engineering than for the teams around it. Overselling that costs trust.
+2. **It started with engineers.** A company-wide contract needs product, design and other teams to want it too. I'd ask how many people outside engineering use it before promising that it works for everyone.
 
 ---
 

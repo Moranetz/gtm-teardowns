@@ -32,7 +32,7 @@ are examples I wrote, not quotes from real users):
 The day-30 job is to build that graded map from public repo + community
 activity (work emails and org memberships are often right there), then sell
 the managed/enterprise layer to people who already chose the product. No
-cold pitch ever needs to happen; the first hundred conversations are
+cold pitch would be needed; the first conversations would be
 "you're already running us — here's what the version with SSO, support,
 and SOC 2 paperwork costs." The open-source funnel is the SDR.
 
@@ -80,3 +80,5 @@ seriously.
 Onyx announced on October 21, 2026 that it's joining Zoom. It says the product stays open source and separate, with the same team. The question of a first salesperson is mostly history now.
 
 One of my graded signals was also too generous. Single sign-on (SAML) is in the free version today, so a question about setting it up doesn't mean someone needs to pay. Permissions by role and inherited permissions are in the paid plan, so the third signal is the one I'd keep.
+
+Then I counted. On December 27 the repository had about 34,000 stars and 1,646 issues. Only eight people from outside the company had put "permission" or "RBAC" in an issue title, and some of those were reporting bugs. Three of the eight name an employer on their profile. So the signal is there, but it gives you a handful of names in about two and a half years. It can tell you what to say to someone who writes in. It can't fill a salesperson's week.
