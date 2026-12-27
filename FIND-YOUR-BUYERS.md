@@ -28,7 +28,7 @@ Before you buy a tool or write a sequence:
 3. Talk to people at both. Ask what they did about the problem last time, and what it cost them.
 4. If both groups say the same thing, the signal tells you nothing. Drop it, even if it was clever.
 
-Twenty conversations won't prove a signal works. They're enough to notice a bad one early.
+Twenty conversations won't prove a signal works. They're enough to notice a bad one early. Even a useless signal can look good: if half of all companies have the problem anyway, your ten will come out ahead by three or more about one time in eight, by luck. Being ahead by five happens about one time in fifty.
 
 "Send me some information" isn't a yes. Count people who paid, sent you something or agreed to a day.
 
