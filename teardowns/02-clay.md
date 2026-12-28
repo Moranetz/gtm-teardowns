@@ -20,7 +20,7 @@ Connecting any outside service moved down from an $800 plan to the $495 one. Cla
 
 ## Where the buyer gives themselves away
 
-The obvious sign is a sales job ad that names ZoomInfo or Apollo and never Clay. I tried it on December 28, 2026, with [the search in this project](../tools/README.md), across 205 mostly US tech companies.
+The obvious sign is a sales job ad that names ZoomInfo or Apollo and never Clay. I tried it on December 28, 2026, with [the search in this project](../tools/README.md), across 205 mostly US tech companies, leaving out ZoomInfo and Apollo themselves.
 
 42 of them name ZoomInfo or Apollo. 18 of those also name Clay somewhere in their ads, and 24 never do. It looks like a list of 24 people to call, until you see that two of them, [Intercom](https://www.clay.com/customers/intercom) and [Vanta](https://www.clay.com/customers/vanta), have customer stories on Clay's site.
 
