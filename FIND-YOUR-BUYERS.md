@@ -54,9 +54,13 @@ I haven't tested any of these on a buyer. In December 2026 I only checked whethe
 
 | Study | The signal | On second look |
 |---|---|---|
+| [Stripe](teardowns/01-stripe.md) | Ads for someone to rebuild or choose the billing system | The best of these. Six clear examples on 148 job boards, with names, dates and money involved. Some have already chosen |
 | [Agave](teardowns/09-agave.md) | Accounting ads that name a system Agave connects to | Weak. The two systems may already be connected. Ads that describe fixing the connection are better and rarer: three of the 12 contractors I found |
 | [Offstream](teardowns/04-offstream.md) | Carbon projects registered with no credits issued yet | Mostly fails. One registry names 26 biochar companies still waiting. Their own filings show 18 already had a vendor or their own system, and eight of those had Offstream |
-| [Onyx](teardowns/08-onyx.md) | Users asking how to set up single sign-on | Wrong. That's in the free version, so it fails question 4 |
-| [Onyx](teardowns/08-onyx.md) | Users asking about permissions across departments | It's in the paid plan, but only eight outsiders have put it in a title, among 1,646 issues. Too few to build a list from |
+| [Onyx](teardowns/08-onyx.md) | Users asking how to set up single sign-on | Wrong. The code went free in October 2025 while the pricing page still charged for it. Check both |
+| [Onyx](teardowns/08-onyx.md) | Users asking about permissions across departments | It's in the paid plan, but only eight outsiders have put it in a title, among 1,646 issues. Too few to build a list from, and at least three were complaining that the paid feature was broken, so they'd probably already bought it |
+| [Linear](teardowns/03-linear.md) | Job ads that name both Jira and Linear | Fails. Eight real matches in 207 companies, and only one ad described both as part of the work |
+| [Domu](teardowns/07-domu.md) | Lenders hiring someone to put AI into collections | Clear when you find it, but rare. Two examples in 50 job boards, and one of those plans to build its own |
+| [JustAI](teardowns/06-justwords.md) | Marketing ads that name Braze or Iterable and ask for A/B testing | Fails question 3. Of 17 companies hiring for this work, 15 mention testing, so it separates nobody |
 | [Clay](teardowns/02-clay.md) | Sales ads that name ZoomInfo or Apollo and never Clay | Fails. 24 of the 205 companies I searched fit, and at least two of them are already Clay customers. An ad can't show that a company doesn't have something |
 | [Willow](teardowns/05-willow.md) | Job ads that name a dictation app | Too rare. One company in 207, and it named a rival. The useful list is in Willow's own usage data |

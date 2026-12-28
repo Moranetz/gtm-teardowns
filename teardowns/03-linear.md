@@ -1,95 +1,55 @@
-# Linear: how it sells to larger companies
+# Linear: the price counts people, and half the work isn't done by people
 
-> Who buys, how pricing works, what the messaging gets right and where it is exposed. From public information, mid-2026.
+> Linear is where software teams keep track of what they're building. Written in mid-2026 and rewritten on December 28, 2026. What I got wrong is at the end.
 
----
+Linear [charges by the person](https://linear.app/pricing): $10 or $16 a month each, billed yearly, with a custom price for large companies. In August it said that AI agents now [create half the work](https://linear.app/now/sharing-growth-with-the-people-building-linear) in it, up from 3% a year earlier.
 
-## Linear in one paragraph
+An agent doesn't need a seat. So Linear has started charging for some of what agents do. Its coding agent, automations and code reviews come out of [a prepaid balance](https://linear.app/docs/ai-credits), and a standard review costs $0.98. In December it [advertised for someone](https://jobs.ashbyhq.com/linear/1aa6f672-5917-49aa-b015-70ebff901923) to handle its deals, including "usage-based and consumption deals as AI billing rolls out".
 
-Linear is the project-tracking and software-development platform that displaced Jira in the modern engineering-team segment. The product is opinionated, fast, beautifully designed, and built around a specific philosophy of how software teams should actually run — issues are first-class, the cycle (sprint) cadence is baked in, the keyboard-first interaction model is the differentiating feature, and the integrations into the modern developer stack (GitHub, Slack, Figma, Notion) are tight. Linear is the rare modern software company where the brand and the product are inseparable — buyers don't just choose Linear because it has features; they choose Linear because the *taste* of the product matches their team's taste. The category is **opinionated project management for software teams**.
+In June I wrote that Linear grows as its customers hire. That could stop being true at the companies that like it most.
 
----
+## Who decides to switch
 
-## Who buys: Mid-Market and Enterprise
+I used to think engineers brought Linear in and pulled everybody else along. Then I read eight of the switch stories on Linear's site.
 
-Linear started product-led, expanding from individual developers to small teams to engineering organizations through team-led adoption. The sales team's work is to turn those footholds into company-wide contracts.
+| Company | How it started |
+|---|---|
+| [OpenAI](https://linear.app/customers/openai) | Individual teams tried it and it spread |
+| [Opendoor](https://linear.app/customers/opendoor) | A new CEO wanted work to be visible across the company |
+| [Automattic](https://linear.app/customers/automattic) | "Two recent arrivals", one of them the VP of Product |
+| [Brex](https://linear.app/customers/brex) | A pilot, as part of the CEO's plan to rebuild the company |
+| [Zalando](https://linear.app/customers/zalando) | A 60-day pilot backed by the CTO, then more than 3,000 people |
+| [Cars24](https://linear.app/customers/cars24) | Told by the head of AI, who wanted agents to do more of the work |
+| [Klaviyo](https://linear.app/customers/klaviyo) | Told by the director of product operations |
+| [Oscar Health](https://linear.app/customers/oscar) | Doesn't say |
 
-**The buyer archetype.**
-- 200-5,000 person company, often Series C or later
-- Has Linear already deployed in some engineering teams (often the most-respected teams)
-- Engineering leadership is the champion; IT / Procurement is the gate
-- Currently running Jira (or a hybrid of Linear-in-some-teams + Jira-in-others)
+One of the eight clearly spread from the bottom. In most of the others, somebody senior wanted to see what the whole company was building. Linear picked these stories, and it has reasons to pick ones that appeal to executives.
 
-**The appraisal pattern this archetype runs.**
-- **Relevance:** does this expansion conversation match where my best engineering teams already want to go?
-- **Threat:** what does the Jira migration cost — both in implementation work and in the political cost of telling Jira-fans they're moving to Linear?
-- **Credibility:** does the salesperson understand my engineering org's actual workflow, or are they running a generic project-management pitch?
-- **Effort:** is the procurement cycle, security review, and SSO/SCIM provisioning all going to land in the same quarter, or am I signing up for a 9-month rollout?
+## Where the buyer gives themselves away
 
-**The implication.** Linear's sales team is selling a **taste-led expansion** disguised as a project-management contract. The actual buying decision is being driven by the company's strongest engineering teams pulling the rest of the org with them. The work is to (a) identify the strongest-pull internal champions, (b) reduce the procurement / IT / security friction to the absolute minimum, and (c) make the case that company-wide standardization on Linear is the obvious move rather than a controversial one. That is mostly expanding inside companies that already use it.
+The obvious sign is a company using Linear in some teams and Jira in others. I searched the job ads of 207 companies on December 28. Twelve named both. Four of those didn't count: Linear itself, one that sells to Linear, one that connects to both, and one robotics ad about "non-linear" maths. Of the eight left, only Komodo Health's described both as part of the work. The rest mostly ask for experience with "tools such as Linear, Jira, Asana".
 
----
+So that sign fails. There's another I'd try next. Opendoor and Automattic both switched soon after a senior person arrived. New executives get announced by name, with a date. A company with a new head of product, whose ads still describe work in Jira, might be open to a call. I haven't tested it, and it rests on two stories.
 
-## Pricing-model analysis
+## What an investor would ask
 
-Linear publishes per-seat pricing: Free, Basic at $10 and Business at $16 per user per month billed yearly, plus an Enterprise tier with custom pricing. SAML and SCIM are only in the Enterprise tier.
+How big is it? Linear says it passed $100M a year in recurring revenue, with more than 40,000 paying companies. Those are its own figures. They come to roughly $2,500 a company, so most customers must be small.
 
-**What the pricing structure tells me.**
+What is it worth? Employees sold shares in August at a $2.5 billion valuation.
 
-1. **The free + paid-tier funnel is doing serious top-of-funnel work.** Individual developers adopt Linear on the free tier, small teams adopt the Basic tier, and sales closes the move from "we have 3 teams on Linear" to "we are standardizing on Linear company-wide." Selling is mostly downstream of product-led adoption.
+What could go wrong? Jira. Linear's main case against it is that coding agents work better in Linear. [Jira's pricing page](https://www.atlassian.com/software/jira/pricing) now talks about connecting Claude and Cursor too.
 
-2. **The per-seat model creates predictable expansion mechanics.** Headcount growth in customer companies produces natural seat-count expansion. Customer-success motion on existing accounts is structurally a high-leverage activity.
+How does it get around old contracts? It [offers to waive its own fees](https://linear.app/switch) while a customer's Jira contract runs out.
 
-3. **The Enterprise-tier feature gates (SSO, SCIM, audit logging, advanced permissions) are the standard B2B-procurement security gates.** These are the gates IT and security teams require to approve company-wide deployment. The sale often hinges on the IT-and-security team's sign-off cycle, not on the engineering team's preference (which is already pro-Linear by the time sales gets involved).
+## What would prove me wrong
 
-**The deal architecture implication.** My guess is that these deals are five- to six-figure annual contracts that take three to six months. I don't have a source for either. The motion is **expansion-led**, because the engineers have already adopted it. Selling it company-wide looks a lot like managing a rollout: getting through IT, security and procurement while keeping the engineers on side.
+If the pricing page at the end of June 2027 still charges mainly by the person, and AI credits are still an extra, then agents didn't threaten the seat price as quickly as I expect.
 
----
+For who decides, take the next ten switch stories that name who started it. If six or more began with engineers, my first version was right.
 
-## Messaging teardown
+## What I got wrong
 
-Linear's external messaging is, alongside Stripe's, among the highest-quality writing in B2B software. The voice is opinionated, taste-driven, and confident — the marketing reads like a manifesto rather than a feature list.
-
-**What Linear's messaging does right.**
-
-1. **The brand voice is a moat.** Linear's writing voice — terse, design-conscious, opinionated about what software-team work *should* look like — is the surface where the brand differentiates from Jira / Asana / monday.com. Competitors can match Linear's features eventually; matching the voice is much harder.
-
-2. **The product-led credibility is the marketing.** Linear's marketing leans heavily on the product itself — screenshots, demos, in-product tours. The marketing strategy is "let the product do the convincing," which works because the product genuinely is unusual.
-
-3. **The customer logos do the right work.** Linear's customer roster (OpenAI, Ramp, Vercel, Cash App, Mercury, etc.) is heavy on companies that other engineering teams visibly respect. The implicit social-proof argument is "your favorite engineering team is on Linear; you should be too." For the Mid-Market/Enterprise buyer's champion (the engineering-org leader), this is the most effective single social-proof move available.
-
-**Where the messaging is doing the standard SaaS thing.**
-
-1. **The Enterprise-tier landing page is generic.** Linear's main marketing surface is exceptional; the Enterprise-specific pages (SSO/SCIM/permissions/audit-log) are competent but generic. The voice flattens to standard B2B-security-language. This is probably the right move (IT/security buyers don't want manifesto-voice; they want checklist-voice), but it leaves a gap — the Enterprise-tier surface doesn't reinforce the brand the way the rest of Linear's marketing does.
-
-2. **The case against Jira lives on its own page.** I first wrote that Linear barely named Jira. An archived copy of its "Switch to Linear" page from June 7 names it several times and says Oscar Health moved 600 engineers in a month. The pricing page doesn't make that argument, so a buyer comparing prices has to go looking for it.
-
-3. **The pricing page is conventional.** Tiered, feature-gated, standard SaaS shape. The voice that makes Linear's product marketing distinctive is absent. A pricing page that named the *kinds of engineering organizations* each tier maps to would be more Linear-shaped than the current pricing page is.
-
----
-
-## Where Linear is winning publicly
-
-1. **The opinionated-design moat is genuinely difficult to copy.** Linear is not "Jira but prettier." It is a structurally different opinion about how software work should be tracked — issue-first, cycle-first, keyboard-first. Competitors who copy the visual design (and there have been several) miss the underlying philosophy and end up shipping inferior products. The opinion is the moat.
-
-2. **It can spread without a salesperson.** The free plan has no limit on members, so one team can start using Linear before anyone in procurement hears about it.
-
-3. **The upgrade has an obvious trigger.** The free plan stops at two teams and 250 issues, so the limits arrive about when a tool starts to matter.
-
----
-
-## Where Linear is vulnerable
-
-1. **The Jira incumbent is sticky in enterprise.** Despite Linear's product superiority, Jira has 15+ years of enterprise procurement penetration, integration depth, and IT-team familiarity. The real competitor is the cost of switching. "We already have Jira" is probably the hardest objection Linear hears.
-
-2. **It started with engineers.** A company-wide contract needs product, design and other teams to want it too. I'd ask how many people outside engineering use it before promising that it works for everyone.
-
----
-
-## Limits
-
-Written from public information in mid-2026. I don't know the company's real deal mix, close rates or forecasts, so treat this as a starting point. If something is wrong, open an issue.
-
-## Checked again, December 2026
-
-The "Switch" page is blunter now. It opens by saying large engineering organizations are replacing Jira, lists Salesforce and Yahoo among the companies that moved, and gives coding agents as the main reason. My point about the Jira story being too quiet is out of date.
+- I said the strongest engineering teams pull the company in. Most of the stories don't show that.
+- I missed the charge for AI use, which is now the most interesting thing about the price.
+- I guessed that contracts take three to six months. I had no source. The pilots I could find took about two months or less.
+- I spent a page praising the design and the writing. It told a founder nothing they could use.

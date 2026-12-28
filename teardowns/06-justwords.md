@@ -1,66 +1,48 @@
-# Just Words' first dedicated sales motion
+# JustAI: a pilot can win every test and still stall
 
-> A one-page look at how JustAI / Just Words
-> (getjust.ai) could sell, by Marion Moranetz. Built from public surfaces — the site,
-> the YC posting (live 2026-06-11), the YC company page. Where I'm inferring
-> I say so. No inside data; this is how it looks from outside.
+> JustAI, which used to be called Just Words, makes AI agents that write and test marketing messages for apps like Coursera and Notion. Written in June 2026 and rewritten on December 28, 2026. What I got wrong is at the end.
 
----
+A company that sells automatic testing should be able to prove it works. That's supposed to be the easy part. In October 2026 [the founders described](https://www.getjust.ai/blog/founders-note-justai26) their hardest pilots. The product showed clear gains, and then everyone "went in circles trying to reconcile them with other platforms". JustAI's numbers and the customer's numbers measured different things.
 
-## The situation, stated plainly
+So the customer had a product that was winning and couldn't agree that it had won.
 
-Four people, a logo wall that includes Grammarly, Notion, ClickUp, and
-Coursera, quantified case studies ("Grammarly's growth by 16%"), and a sales
-job posted at $150–350K. That combination says the founder has been closing
-these logos herself and is buying back her calendar. The first salesperson inherits
-deals that were won on founder credibility — a Pinterest/Twitter growth lead
-selling to growth leads — and has to prove the motion survives without it.
+[Its story about Thumbtack](https://www.getjust.ai/blog/from-great-ctrs-to-real-results-justai-evolution-with-thumbtack) shows how that happens. Clicks rose by as much as 80%. Then Thumbtack asked whether more people were requesting jobs, which is how it makes money. After the target was changed to requests, one type of reminder raised them by 1.4%. The second number is smaller, and it's the one worth paying for.
 
-## The asymmetric move: the outbound is the demo
+If I were selling this, I'd settle one question before the pilot starts: whose number decides, and where does it live? I'd get the person who owns that number to agree in writing.
 
-The product's entire claim is that AI agents out-experiment human marketers —
-100+ message variants where a team ships five. Anyone selling that claim with
-a static, hand-written sequence is contradicting the pitch in the prospect's
-inbox. So run the sales motion *through the product*: every outbound
-sequence, subject line, and landing page variant optimized by the Decisioning
-agent, with the experiment log attached. The close becomes "you just watched
-it work on you." The buyer is a CMO or growth lead — the one persona on earth
-who will check whether the vendor's own funnel practices what it sells. No
-competitor can copy this without the product to do it.
+## The idea I had to drop
 
-Second-order version of the same move: discovery should quantify the buyer's
-**experiment velocity** — tests shipped per marketer per month — and price
-the conversation against it. That turns a tooling sale into a capacity sale,
-which is where a $150K+ ACV conversation can actually live.
+In June I said JustAI should sell with its own product. Let its agents write and test every cold email, then tell the buyer they'd just watched it work on them.
 
-## What the public surface gets right
+It breaks on arithmetic. To tell a 2% reply rate from a 3% one, you need about 3,800 people for each version. To tell 5% from 7.5% you need about 1,500. (That's the usual standard: 95% confidence, and an 80% chance of spotting a real difference.) JustAI sells to heads of marketing at large consumer apps, and there aren't enough of them.
 
-1. **The proof is mechanism-shaped.** "Notion tests 100+ content variations"
-   shows the workflow, not just the outcome — the case-study format that
-   lands with methodology-literate buyers.
-2. **The logo wall is real and recent.** Seven named customers with numbers
-   attached, at a four-person company. That is an unusually strong
-   proof-to-headcount ratio and it should lead every deck.
-3. **Four named agents (Strategy, Creative, Decisioning, Data)** give a demo
-   a natural order and an expansion path — land on Decisioning, expand to
-   the full lifecycle.
+JustAI's engineers [ran into the same wall](https://www.getjust.ai/blog/bandits-at-fleet-scale). A campaign split into 21,394 groups and 30 versions gave most groups "too few sends to tell their variants apart".
 
-## The gaps I see
+You can try the sums on your own list with [this calculator](https://github.com/Moranetz/sales-instrument).
 
-1. **Two stories on one page.** The headline sells "a modern workflow for lifecycle marketing" and the line under it sells "1-1 personalization at scale." They're close, but a buyer has to work out which one they're paying for.
-2. **No public pricing, no packaging.** With sales pay at $150–350K, the deals must
-   be mid-five to six figures; procurement needs something to hold. Sales
-   will be inventing the packaging deal by deal until a rate card
-   exists, even an internal one.
-3. **The case studies predate the sales motion.** They were founder-sold.
-   The real test for the first sales hire is one customer closed without the
-   founder on a call. Until then nobody knows if anyone else can sell it.
+## Where the buyer gives themselves away
 
-## What this teardown is not
+I couldn't find a sign that works. The nearest was ads for marketers who run Braze or Iterable, two tools JustAI connects to, and who are asked to run A/B tests. Of 17 companies hiring for that kind of work in December, 15 mentioned testing. When nearly everyone says it, it tells you nothing about who has the problem.
 
-Inside knowledge, an endorsement, or a promise the idea survives contact with
-non-public reality. It is what I could see from outside, taken seriously.
+## What an investor would ask
 
-## Checked again, December 2026
+How much has it raised? [A press release](https://smb.salisburypost.com/article/JustAI-Raises-dollar17M-Series-A-to-Build-an-Agentic-Marketing-Platform/6a3abc6a564d536c69a53628) in June 2026 said $17M, led by Base10, and that recurring revenue grew fivefold this year. It didn't say from what. [The company's own blog](https://www.getjust.ai/blog/justai-seriesa) says $17.5M.
 
-The company goes by JustAI and its YC page lists 15 people. The site now calls itself a full-stack lifecycle marketing platform, which settles the two stories. (I first wrote that the site and the YC page each told a different one. The homepage told both.) The Grammarly result it shows has changed from "growth by 16%" to 7% more premium subscriptions. There is still no public pricing.
+What does it cost? Nothing is published.
+
+Who else does this? Mostly the companies that already send the messages. Braze, which JustAI connects to, [agreed to buy OfferFit](https://www.braze.com/press-releases/braze-announces-agreement-to-acquire-offerfit) for $325M in 2025. MoEngage [bought Aampe](https://techcrunch.com/2026/06/23/indias-moengage-bets-marketings-future-on-millions-of-ai-agents/) in June 2026. [Hightouch](https://hightouch.com/platform/ai-decisioning) sells the same idea, and [says it passed $100M](https://techcrunch.com/2026/04/15/hightouch-reaches-100m-arr-fueled-by-marketing-tools-powered-by-ai/) in recurring revenue.
+
+What could go wrong? The tool that sends the message also counts the result. If the argument is about whose numbers are right, that's a bad position to argue from outside.
+
+Can anyone but the founders sell it? A sales job was up [in February](https://web.archive.org/web/20260205174131/https://www.ycombinator.com/companies/justai/jobs/NOV6eqU-founding-account-executive) as the "first dedicated sales hire", at $120,000 to $300,000. [The same listing](https://www.ycombinator.com/companies/justai/jobs/NOV6eqU-enterprise-account-executive) is still open at $150,000 to $350,000, for "an early sales team". I can't tell whether it was filled and reopened.
+
+## What would prove me wrong
+
+If JustAI publishes three new customer stories by the end of June 2027, and all three lead with clicks or opens, then buyers care less about whose number it is than I think.
+
+## What I got wrong
+
+- I said no competitor could copy the idea of selling with the product. At least three sell something close enough to do it.
+- I quoted "Grammarly's growth by 16%". [The case study](https://www.getjust.ai/blog/just-words-compounded-grammarly-s-growth-by-16) says 16% was email engagement, and paid subscriptions rose 7%. I'd only read the headline.
+- I said seven customers had numbers attached. On the homepage I read, only one had a result.
+- I guessed at contract sizes from the salary in the job ad.

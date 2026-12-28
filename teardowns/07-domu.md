@@ -1,73 +1,54 @@
-# Domu's expansion motion
+# Domu: start with the calls that are hardest to get approved
 
-> A one-page look at how Domu (domu.ai) could sell, by Marion Moranetz. Built from public surfaces — the site, its YC job ad
-> (live 2026-06-11), the YC company page. Where I'm inferring I say so. No
-> inside data; this is how it looks from outside.
+> Domu makes AI agents that phone people about overdue loans, for banks and lenders. Written in June 2026 and rewritten on December 28, 2026. What I got wrong is at the end.
 
----
+Collecting debt is a bad first job for an AI caller if you want an easy sale. The rules are strict, the person on the phone is under stress, and the bank answers for whatever gets said. Somebody in compliance has to approve all of it.
 
-## The situation, stated plainly
+In June I read Domu's homepage as a plan: get through that review once, then sell the same bank easier jobs. The site has since moved the same way. [It now says](https://domu.ai/) the engine was built for collections, "where the rules are strictest", and also handles payments, new applications, renewals and everyday servicing.
 
-Eight of the twenty largest banks and insurers in the Americas, 12x
-year-over-year growth, a million-plus in revenue per employee — and a job ad
-that says the quiet part: "this isn't a traditional sales role." It isn't.
-With logos like BNP Paribas already landed, the constraint is not demand;
-it is how much expansion one person can systematize inside accounts whose
-procurement cycles were designed to exhaust vendors. The job is
-growing accounts it already has.
+A homepage shows what a company wants to sell. Two of its customers show a bit more.
 
-## The asymmetric move: the homepage already announced the strategy
+- [Banco BV's](https://domu.ai/customers/banco-bv) head of collections says the bank's Responsible AI area was created out of the Domu project. The review didn't exist until this work needed one.
+- [Alorica](https://alorica.com/news/detail/alorica-and-domu-ai-driven-loan-servicing/), which answers calls for other companies, uses Domu for loan servicing and for arranging returns. It said in June that it was getting ready to add more loan portfolios and outbound calls. Alorica published that itself.
 
-Domu's YC page says "debt collection." Domu's homepage says **"AI Agents
-Built For Intelligent Servicing."** That rebrand is the expansion thesis in
-public: collections is the wedge, the whole servicing lifecycle is the
-account plan. The list of what to sell next follows from that one word:
-every existing collections deployment is a beachhead into payment
-reminders, retention saves, claims follow-up, onboarding verification:
-same channels, same compliance envelope, same integration, new budget
-lines. The pitch to an incumbent client isn't "buy more collections
-capacity," it's "the agents you already audited can carry your other
-high-volume interactions." Land-and-expand where the *audit* is the moat.
+What I can't see is the part that matters: whether the second use got through review faster than the first.
 
-And the audit is the moat: the site leads with SOC 2 Type II, CFPB, TCPA,
-PCI, and a case study whose headline metric is "30% fewer complaints per
-100 calls" — a *compliance* outcome, not a revenue outcome. In regulated
-servicing, the buyer who renews and expands is the one who sleeps better.
-Expansion decks should be co-addressed to the compliance officer from page
-one; that is the stakeholder the incumbent vendors ignore.
+## The number I'd ask about first
 
-## What the public surface gets right
+Domu's homepage claims more than 65 million conversations a month. It also shows a counter headed "Conversations Handled".
 
-1. **Proof in the buyer's units.** Fewer complaints per 100 calls, lift in
-   liquidation, right-party contact rates — metrics in collections-operator
-   language, not SaaS language. Rare and credible.
-2. **"Start a Pilot" as the only CTA.** Honest about how F500 financial
-   services actually buys. No fake self-serve.
-3. **The compliance wall up front.** Four certifications above the fold is
-   correct sequencing for this buyer.
+| Date | Counter |
+|---|---|
+| [August 16](https://web.archive.org/web/20260816011840/https://domu.ai/) | 344,666,952 |
+| [October 14](https://web.archive.org/web/20261014214620/https://domu.ai/) | 346,837,607 |
+| [November 14](https://web.archive.org/web/20261114211929/https://domu.ai/) | 347,643,310 |
+| December 28 | 349,478,725 |
 
-## The gaps I see
+That's about 1.1 million a month. There may be a dull explanation. The two could count different things, or the counter could be decoration. I'd want to hear it before I believed either number.
 
-1. **It's asking one person to do three jobs.** The ad covers growing
-   existing accounts, organizing customer support and opening new
-   industries, for a $50–110K base. I'd expect one of the three to slip.
-2. **The job title can't decide.** It says "AE or SDR", meaning someone who
-   closes deals or someone who finds them. The work described is growing
-   existing accounts, which is neither.
-3. **Healthcare is named but not proven.** The product description claims
-   financial services *and healthcare*; the proof wall is all
-   finance/insurance. The first healthcare collections logo is the
-   highest-value close available — it opens a second regulated vertical
-   where the compliance moat transfers (HIPAA being the new wall to climb).
+## Where the buyer gives themselves away
 
-## What this teardown is not
+Lenders advertise for the person who will put AI into collections. Out of 50 lender and fintech job boards checked in December, two had a clear example: [GoodLeap](https://jobs.lever.co/goodleap/922fb9d5-9600-4457-837f-3f2b00fbecc4) and [Stripe](https://stripe.com/jobs/search?gh_jid=8499999), for the loans it makes to businesses.
 
-Inside knowledge, an endorsement, or a promise the idea survives contact
-with non-public reality. It is what I could see from outside, taken
-seriously.
+GoodLeap's shows the problem with this sign. It wants somebody to build the automation themselves. The company with the clearest need may have already decided not to buy, so the first question is whether that's settled.
 
-## Checked again, December 2026
+## What an investor would ask
 
-The expansion happened. The homepage now says the same engine handles payments, originations, renewals and everyday servicing. The "fewer complaints per 100 calls" figure is gone, and so is "Start a Pilot". The leading numbers are now debt resolved and cost per account, which are money figures, so the site no longer leads with the compliance outcome I praised.
+Who pays? Lenders, and the companies that service loans for them. Domu publishes no prices. [Its ad for a customer success lead](https://www.ycombinator.com/companies/domu-technology-inc/jobs/SWNwuWg-customer-success-lead) asks someone to take the largest accounts past $1M a year.
 
-The sales role on its YC page now lists $70–150K. Healthcare is still in the YC description and still missing from the homepage.
+How much has it raised? Its own [page for AI agents](https://domu.ai/for-agents) says a $25M Series A led by Standard Capital. [Dealroom](https://dealroom.co/news/talk-UkFAmZdftcw-domus-ai-agents-out-collect-human-call-centres/) says $15M. I couldn't find an announcement that settles it.
+
+Who else does this? [Salient](https://www.trysalient.com/) sells AI collections calls to lenders with the compliance built in, and a separate product that audits calls. [Fortune reported](https://fortune.com/2025/12/18/salients-quiet-ai-boom-how-this-two-year-old-startup-is-building-a-company-to-survive-the-bubble-burst/) in December 2025 that it had reached $25M in recurring revenue at a $500M valuation. Being good at compliance doesn't set Domu apart from that.
+
+What could go wrong? Large lenders build it themselves, as GoodLeap seems to be doing.
+
+## What would prove me wrong
+
+By the end of June 2027, if neither Alorica nor any other named customer has said in public that they gave Domu another kind of call, I was wrong about the easier second sale.
+
+## What I got wrong
+
+- I said the passed review was Domu's lasting advantage and that rivals ignored compliance. Salient sells the same promise.
+- I repeated that it works with eight of the 20 largest banks and insurers as a fact. It's Domu's own claim, and it goes back to its launch post.
+- I said it didn't need to look for customers. [Another sales ad](https://www.ycombinator.com/companies/domu-technology-inc/jobs/EUpHM75-founding-sdr-or-ae) describes a three-person team making 750 calls a week.
+- I praised it for leading with fewer complaints. Two of the three customer results on the page led with something else.

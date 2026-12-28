@@ -1,84 +1,43 @@
-# Onyx's first sales motion
+# Onyx: the people complaining in public had often already paid
 
-> A one-page look at how Onyx (onyx.app) could sell, by Marion Moranetz. Built from public surfaces — the site, the GitHub repo, the YC
-> posting (live 2026-06-12) and company page. Where I'm inferring I say so.
-> No inside data; this is how it looks from outside.
+> Onyx is an AI search tool companies can run on their own servers. The basic version is free. Zoom bought the company in September 2026. I wrote this in June 2026, when it was still independent, and rewrote it on December 28. What I got wrong is at the end.
 
----
+Onyx's users ask for help in public, on GitHub. In June I thought that was a sales list. Someone asking how to control who can see what has outgrown the free version, so call them.
 
-## The situation, stated plainly
+In December I counted. The project had about 34,000 stars and more than 1,600 issues. Eight people from outside the company had put "permission" or "RBAC", the usual word for access by role, in an issue title. Three of the eight name an employer on their profile. That's two and a half years of issues.
 
-Twenty thousand GitHub stars, a one-line self-host script, Ramp answering
-"thousands of questions a week," Netflix named in the hiring post, $10M
-raised, twenty people, zero salespeople. The commission structure (15% of
-new ARR, to 22.5% with overages) says the founders know exactly what they're
-buying: someone to convert an open-source install base into contracts. The
-question the job ad doesn't answer is *which* installs, and that is what
-decides whether this works.
+Then I read what the eight had written. At least three were reporting that copying permissions over from another system was broken: [from Box](https://github.com/onyx-dot-app/onyx/issues/17052), [from Outlook](https://github.com/onyx-dot-app/onyx/issues/16311) and [from Slack](https://github.com/onyx-dot-app/onyx/issues/9664). Onyx [sells that feature](https://docs.onyx.app/deployment/enterprise_edition). The Box one says it runs on a business license.
 
-## The asymmetric move: the repo is the territory
+Somebody complaining that a paid feature is broken has probably already paid, or is trying it out. I'd been about to call customers and offer them what they had.
 
-A closed-source competitor buys intent data. Onyx's intent data is public and
-self-reporting: every GitHub issue, discussion thread, and community
-question is a company telling you they run Onyx in production — and *what
-stage* they've reached. The tells are graded (these questions
-are examples I wrote, not quotes from real users):
+## Where I'd start instead
 
-- "How do I configure the Slack connector" = team deployment, early.
-- "Okta/SAML SSO setup" = IT is now involved. Enterprise-readiness moment.
-- "Granular permissions across departments" = the deployment outgrew its
-  champion. This is the call to make this week, not this quarter.
+The company had already named some of its free users. [Its ad for a first salesperson](https://web.archive.org/web/20260820002912/https://www.ycombinator.com/companies/onyx/jobs/Gm0Hw6L-founding-account-executive) lists Netflix, Ramp and Applied Intuition as customers. In the next sentence it lists Roku, Zendesk and L3Harris as open-source users. The ad was written to impress applicants. The second list is three large companies that use the product and, going by the wording, don't pay for it.
 
-The day-30 job is to build that graded map from public repo + community
-activity (work emails and org memberships are often right there), then sell
-the managed/enterprise layer to people who already chose the product. No
-cold pitch would be needed; the first conversations would be
-"you're already running us — here's what the version with SSO, support,
-and SOC 2 paperwork costs." The open-source funnel is the SDR.
+I don't know whether anyone at Onyx called them.
 
-## The second move: sell with evals, because the homepage already does
+## Check the code as well as the pricing page
 
-Onyx's homepage leads with a benchmark wall — 64% win rate vs ChatGPT,
-68.1% vs Claude, 76% vs Notion AI on 99 workplace questions. Comparative
-claims that aggressive invite a "prove it" from every technical buyer. So
-productize the proof: the standard POC is *reproducing the leaderboard on
-the prospect's own corpus* — their 99 questions, their docs, scored the
-same way. ML founders built this company (Alation NLP; transformers work);
-a seller who closes with evals instead of slideware sells the way the
-founders think, and turns the riskiest part of the deal (does it work on
-OUR mess?) into the close itself.
+I'd also graded a question about single sign-on as a sign that someone was ready to pay. Onyx had [moved that into the free code](https://github.com/onyx-dot-app/onyx/pull/5739) in October 2025. Its pricing page [still listed it under Enterprise](https://web.archive.org/web/20261114033604/https://onyx.app/pricing) in November 2026. One of them was out of date, and a buyer who read the code would have known which.
 
-## What the public surface gets right
+## What an investor would ask
 
-1. **Proof density is unusually high.** Benchmarks with numbers, a named
-   case study with a quantified claim (30x ROI at Ramp), 20K stars,
-   "1,000+ teams." Most seed-stage decks wish for one of these.
-2. **The open-source framing is commercially honest** — "complete
-   transparency into what is going on with your team's documents" converts
-   the scariest enterprise objection (our data, your AI) into the pitch.
-3. **SOC 2 Type II + GDPR already done.** The compliance homework that
-   stalls most AI deals at this stage is pre-cleared.
+Who paid? Companies that want AI search and won't let their documents leave their own servers. Until at least November there was a plan at $20 a person a month. [Today](https://onyx.app/pricing) there's a free version and a price you have to ask for.
 
-## The gaps I see
+Who backed it? Khosla Ventures and First Round led [a $10M seed round](https://onyx.app/blog/seed-round) in March 2025. The same post says Netflix rolled it out to more than 14,000 employees.
 
-1. **The license line takes work to find.** What exactly does a self-hoster not get? I first wrote that this was invisible, which was wrong. The repository's license puts the paid code in its own "ee" folders, and the pricing page lists what each plan adds. A buyer still has to read both.
-2. **Netflix is in the job post but not on the site.** Logo rights asymmetry
-   is normal, but sales should know exactly which names it can use, and where,
-   before the first deck goes out.
-3. **The benchmark invites methodology attacks.** 99 questions, self-scored.
-   The eval-as-POC motion (above) is also the defense: stop defending the
-   public number, start generating the prospect's own.
+How did it end? [Zoom bought it](https://dealroom.co/news/156435-zoom-buys-ai-search-startup-onyx-to-win-data-sovereignty-customers/) for a price nobody has published. The founders say it [stays open source](https://onyx.app/blog/onyx-joins-zoom).
 
-## What this teardown is not
+Was my idea new? No. [Common Room](https://www.commonroom.io/solutions/open-source/) sells software that finds the companies behind GitHub activity. Zoom [agreed to buy that too](https://www.zoom.com/en/blog/zoom-to-acquire-common-room/), in July. I found nothing connecting the two deals.
 
-Inside knowledge, an endorsement, or a promise the idea survives contact
-with non-public reality. It is what I could see from outside, taken
-seriously.
+## What would prove me wrong
 
-## Checked again, December 2026
+By the end of June 2027, at least 25 different named companies have asked in Onyx's public issues for something that needs a paid license, without already having one. Then the list was there and I counted it badly.
 
-Onyx announced on October 21, 2026 that it's joining Zoom. It says the product stays open source and separate, with the same team. The question of a first salesperson is mostly history now.
+## What I got wrong
 
-One of my graded signals was also too generous. Single sign-on (SAML) is in the free version today, so a question about setting it up doesn't mean someone needs to pay. Permissions by role and inherited permissions are in the paid plan, so the third signal is the one I'd keep.
-
-Then I counted. On December 27 the repository had about 34,000 stars and 1,646 issues. Only eight people from outside the company had put "permission" or "RBAC" in an issue title, and some of those were reporting bugs. Three of the eight name an employer on their profile. So the signal is there, but it gives you a handful of names in about two and a half years. It can tell you what to say to someone who writes in. It can't fill a salesperson's week.
+- I said the free users were the sales team and no cold call would be needed. Eight people is not a sales team.
+- I treated single sign-on as a paid feature. The code had been free for eight months.
+- I said the job ad didn't say who was using the free version. It named three.
+- I said Netflix wasn't on Onyx's site. It's in the funding post.
+- I wrote 20,000 stars, copied from an old badge on their site.
