@@ -20,7 +20,6 @@ The Funded Startups segment at Stripe is the band of companies that have raised 
 - Has either just integrated Stripe themselves or is about to
 - Often building a SaaS, marketplace, or B2B-payments-adjacent product
 - Already running on AWS / Vercel / Linear / Notion (the modern developer-stack archetype)
-- Spending pattern: $X thousand per month in volume; will grow to $X tens-of-thousands as product-market fit deepens
 
 **The appraisal pattern this archetype runs.**
 - **Relevance:** does this conversation reduce my time-to-payments-working, or add to it?

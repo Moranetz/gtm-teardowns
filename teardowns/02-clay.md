@@ -22,7 +22,7 @@ Clay's customer base spans series-A startups (often founder-led GTM) through ent
 - Increasingly aware that competitors are using Clay to differentiate their outbound motion
 
 **The appraisal pattern this archetype runs.**
-- **Relevance:** does Clay actually replace [INCUMBENT STACK], or is it another tool we add on top?
+- **Relevance:** does Clay replace ZoomInfo and Apollo, or is it another tool we add on top?
 - **Threat:** how much RevOps work do we have to do to deploy it? Is the integration path real?
 - **Credibility:** does the salesperson understand the difference between a data-enrichment problem and a workflow-orchestration problem? Most vendors blur these.
 - **Effort:** is the procurement cycle going to be 6 months or 8 weeks?
