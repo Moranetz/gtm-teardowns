@@ -56,7 +56,7 @@ I haven't tested any of these on a buyer. In December 2026 I only checked whethe
 |---|---|---|
 | [Stripe](teardowns/01-stripe.md) | Ads for someone to rebuild or choose the billing system | The best of these. Six clear examples on 148 job boards, with names, dates and money involved. Some have already chosen |
 | [Agave](teardowns/09-agave.md) | Accounting ads that name a system Agave connects to | Weak. The two systems may already be connected. Ads that describe fixing the connection are better and rarer: three of the 12 contractors I found |
-| [Offstream](teardowns/04-offstream.md) | Carbon projects registered with no credits issued yet | Mostly fails. One registry names 26 biochar companies still waiting. Their own filings show 18 already had a vendor or their own system, and eight of those had Offstream |
+| [Offstream](teardowns/04-offstream.md) | Carbon projects registered with no credits issued yet | Mostly fails. One registry names 26 biochar companies still waiting. At least 19 already had a vendor or their own system, and eight of those had Offstream |
 | [Onyx](teardowns/08-onyx.md) | Users asking how to set up single sign-on | Wrong. The code went free in October 2025 while the pricing page still charged for it. Check both |
 | [Onyx](teardowns/08-onyx.md) | Users asking about permissions across departments | It's in the paid plan, but only eight outsiders have put it in a title, among 1,646 issues. Too few to build a list from, and at least three were complaining that the paid feature was broken, so they'd probably already bought it |
 | [Linear](teardowns/03-linear.md) | Job ads that name both Jira and Linear | Fails. Eight real matches in 207 companies, and only one ad described both as part of the work |

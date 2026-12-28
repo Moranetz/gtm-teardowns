@@ -12,18 +12,20 @@ Then I read what those companies had filed. Each project links to a long design 
 |---|---|
 | Offstream already | 8 |
 | Another named vendor | 8 |
-| Their own system | 2 |
-| No vendor named | 8 |
+| Their own system | 3 |
+| No vendor I could find | 7 |
 
-Six of the first eight name Offstream in the document. The other two are logos on [Offstream's homepage](https://www.useoffstream.com/). Cula appears for three companies and Varaha for two. Three more vendors appear once each.
+Six of the first eight name Offstream in the document. The other two are logos on [Offstream's homepage](https://www.useoffstream.com/). I didn't check the rivals' homepages the same way, so the fair comparison is six against eight. Cula appears for three companies and Varaha for two. Three more vendors appear once each.
 
-So the list wasn't 26 buyers. It was eight at most, and at least four of those mention a monitoring system without saying whose it is.
+One of the three with their own system is [FusionPact](https://www.fusionpact.com/), which sells it to others.
+
+So the list wasn't 26 buyers. It was seven at most. Two of those, Green Carbon and Varhad, [work with Carbonfuture](https://biochartoday.com/news/new-data-from-green-carbon-shows-significant-biochar-carbon-removal-targets-for-indias-largest-japan-led-project/), which offers monitoring software too. That leaves about five.
 
 ## What the list is good for
 
 It's too late for a first sale. Offstream's own [Terraton story](https://www.useoffstream.com/resources/mrv-is-a-service-not-software-how-terraton-closed-its-first-carbon-credit-deal-in-60-days-by-outsourcing-to-offstream) has the customer needing a monitoring provider to win its first credit deal, before it had earned a credit. By the time a project is public, that choice has often been made.
 
-I'd use it for two other things. It shows who is winning: on this one registry, on this one day, Offstream had as many of these companies as every other named vendor together. And it shows trouble. [One project](https://registry.isometric.com/project/prj_1K051N4HQ1S02170) was marked "validation unsuccessful", which says more than waiting does, because everybody waits.
+I'd use it for two other things. It shows who is winning: on this one registry, on this one day, no other vendor was named by as many of these companies as Offstream. And it shows trouble. [One project](https://registry.isometric.com/project/prj_1K051N4HQ1S02170) was marked "validation unsuccessful", which says more than waiting does, because everybody waits.
 
 To find people before they choose, I'd look for the news that comes first, like a new plant, its financing or an early credit sale. I haven't tested that.
 
@@ -37,13 +39,13 @@ What could replace it? The registry. In October 2026 [Isometric added a check](h
 
 ## What would prove me wrong
 
-Look again at the end of 2027 at the eight companies that named no vendor: Alcom, agriCARBON, Carboneyes, Corigin, FusionPact, Green Carbon, Kisiwa Farming and Varhad. If most of those still going have certificates and still name nobody, they never needed one, and being on the list was no reason to call.
+Look again at the end of 2027 at the five companies left: Alcom, agriCARBON, Carboneyes, Corigin and Kisiwa Farming. If most of those still going have certificates and still name nobody, they never needed one, and being on the list was no reason to call.
 
 If most have picked a vendor by then, I gave up on the list too early.
 
 ## What I got wrong
 
-- I called the registry the cleanest list of buyers in the market, and later "about half" of the 50 names. I hadn't opened the project documents.
+- I called the registry the cleanest list of buyers in the market, and later "about half" of the 50 names. I hadn't opened the project documents. My first count after opening them also missed that FusionPact has its own system.
 - I said Offstream's homepage talked about Excel and emailed PDFs. Those words were in [its launch post](https://www.ycombinator.com/launches/LS0-offstream-streamlined-carbon-compliance-for-project-developers).
 - I guessed there were a few hundred serious developers in the world. I had no source.
 
