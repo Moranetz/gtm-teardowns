@@ -1,64 +1,29 @@
-# {Company}: how it sells to {segment}
+# {Company}: {the one thing you noticed}
 
-> Who buys, how pricing works, what the messaging gets right and where it is exposed. From public information as of {month year}.
+> What the product does, in one plain sentence. When you wrote this, and what you used.
 
----
+Open with the fact that surprised you, with a link. Then say what you think it means, and which part of that is your guess.
 
-## {Company} in one paragraph
+## Who bought first
 
-What the product actually is, mechanically — not the category language. Who they sell to. What they replace. The one structural fact about the business that everything else in this teardown hangs on.
+One narrow group, where the company found them, and what happened on the first call. Look for founder interviews and old customer stories. If you can't find it, say so.
 
----
+## What it charges now
 
-## ICP — who buys
-
-Who buys, at what stage, with what stack already in place.
-
-**The buyer archetype.**
-- Company size, stage, who holds budget
-- What they're piecing together today instead of {Company}
-- What's making the status quo newly expensive
-
-**The appraisal pattern this archetype runs.**
-- **Relevance:** does this replace what I have, or stack on top?
-- **Threat:** what does deploying it cost me in time and risk?
-- **Credibility:** does the salesperson understand my actual problem?
-- **Effort:** how long is this cycle going to take me?
-
-**The implication.** One paragraph: what kind of seller wins this buyer, and why.
-
----
+The plans, what you pay for, and what makes someone move up. Check whether seats are charged for. Work out the price of the biggest public plan yourself.
 
 ## Where the buyer gives themselves away
 
-The public thing this buyer writes for somebody else: a job ad, a filing, a help question. What it shows, who else would write it, and whether you can tell who wrote it. [FIND-YOUR-BUYERS.md](FIND-YOUR-BUYERS.md) has the questions to ask.
+The public thing this buyer writes for somebody else: a job ad, a filing, a help question. Then try it, and write down how many you found and how many of those were wrong. [Find where your buyers give themselves away](FIND-YOUR-BUYERS.md) has the questions to ask, and [this search](tools/README.md) reads job ads.
 
----
+## What an investor would ask
 
-## Pricing-model analysis
+Who pays and whether it lasts. What the last price assumes. What could replace it, naming the rival and its price. Mark the company's own numbers as its own.
 
-What's public, what the structure implies about deal size, cycle length, expansion mechanics, and where the money is made. Numbered observations, each ending in a commercial implication.
+## What would prove me wrong
 
----
+Something anyone could look up, with a date. If you can't think of one, you've written a description.
 
-## Messaging teardown
+## What I got wrong
 
-**What {Company}'s messaging does right.** 2-3 numbered, mechanism-level observations.
-
-**Where the messaging is doing the standard SaaS thing.** 2-3 numbered gaps — each one a thing the sales team will have to compensate for in live conversations until marketing catches up.
-
----
-
-## Where {Company} is winning publicly
-
-2-3 numbered. Real advantages, stated at slightly under their weight.
-
-## Where {Company} is vulnerable
-
-2-3 numbered. Honest, specific, sourced from public surfaces. This section is why founders read to the end.
-
----
-
-## What this teardown is not
-
-Inside knowledge, an endorsement, or a promise the idea survives contact with non-public reality. It is what I could see from outside, taken seriously.
+Come back in six months. Leave the mistakes in, with the page that corrected you.

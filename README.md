@@ -19,12 +19,12 @@ By Marion Moranetz, [github.com/Moranetz](https://github.com/Moranetz)
 | [Domu](teardowns/07-domu.md) | A homepage that gives away the expansion plan |
 | [JustAI / Just Words](teardowns/06-justwords.md) | Using the product to sell the product |
 | [Stripe](teardowns/01-stripe.md) | Selling to founders who would rather read the docs |
-| [Clay](teardowns/02-clay.md) | A new category that buyers mistake for an old one |
+| [Clay](teardowns/02-clay.md) | Cutting the price of data to stop being compared with data vendors |
 | [Linear](teardowns/03-linear.md) | Moving a tool engineers love into larger companies |
 
 The studies were checked against the companies' own sites in December 2026, and each one ends with what had changed. Most also had something wrong from the start, usually because I'd missed a page or said more than I could show. Those are corrected. If you work at one of these companies and something is still off, open an issue.
 
-To try this for your own company, start with [Find where your buyers give themselves away](FIND-YOUR-BUYERS.md). It has places to look, four questions that rule out a bad signal, and how my own signals held up. [TEMPLATE.md](TEMPLATE.md) is the outline I used for a full study.
+To try this for your own company, start with [Find where your buyers give themselves away](FIND-YOUR-BUYERS.md). It has places to look, five questions that rule out a bad signal, and how my own signals held up. [A small search tool](tools/README.md) looks through the job ads of about 200 companies for the words you give it. [TEMPLATE.md](TEMPLATE.md) is the outline I used for a full study.
 
 If you're testing two cold emails, [this calculator](https://github.com/Moranetz/sales-instrument) shows whether you have enough people to learn anything. Once someone wants to buy, [Before you charge anyone](https://github.com/Moranetz/poseprompter-stripe-teardown) covers the payment mistakes I made. When you're raising, [Who should I email first?](https://moranetz.github.io/who-to-email-first/) picks five funds out of 146.
 

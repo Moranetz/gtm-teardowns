@@ -1,96 +1,47 @@
-# Clay: how it sells to mid-market and strategic buyers
+# Clay: a price cut that made it harder to compare
 
-> Who buys, how pricing works, what the messaging gets right and where it is exposed. From public information, mid-2026.
+> Clay gathers data on companies and people, then runs sales research on it. Written from public pages in mid-2026 and rewritten on December 28, 2026, after I found that much of the first version was wrong or had no source. What changed is at the end.
 
----
+In March 2026 Clay [cut the price of the data it resells by 50 to 90%](https://www.clay.com/blog/clay-pricing-memo-internal) and began charging for "actions", the work its software does with that data. The memo it published calls the change negative for revenue and profit in the near term.
 
-## Clay in one paragraph
+My reading is that this was about more than cost. While Clay earned a markup on data, its bill looked like a data vendor's, and a buyer could hold it up against ZoomInfo's. A bill for work done has nothing beside it to compare. The memo doesn't say that. It gives reasons about cost, fairness between plans and upgrades.
 
-Clay is the data-enrichment and outbound-research platform that lets a GTM team chain together data sources (LinkedIn, web scrapers, third-party data providers, AI), enrich a target list, and personalize outreach at scale. The product is a spreadsheet-shaped interface for orchestrating outbound research and enrichment workflows that used to require a custom-built data pipeline and a RevOps engineer. Clay sells to sales, RevOps, and growth teams at companies that have decided their outbound motion is a competitive surface they need to win on. The category Clay is defining — and arguably owns — is **GTM data engineering**.
+## Who bought first
 
----
+Clay's first real market was agencies that send cold email for other companies. Co-founder Varun Anand [told First Round](https://review.firstround.com/the-gtm-inflection-points-that-powered-clay-to-a-1b-valuation/) that he found them in WhatsApp and Slack groups, where he waited for someone to bring up a problem with their data.
 
-## Who buys: Mid-Market and Strategic
+He then ran the demo backwards. The customer brought a list or a problem, shared their own screen and did the clicking, while he told them where to click. The aim was to solve the problem within 30 minutes. For a founder working out who to approach first, I think this is the most useful thing Clay has made public: one narrow group, found where it already talks, finishing a real job during the first call.
 
-Clay's customer base spans series-A startups (often founder-led GTM) through enterprise (sales teams of 50 or more running coordinated outbound). This study looks at the upper end of that range: companies with named RevOps leaders, several salespeople, and outbound budgets in the six-figure-annual range.
+## What it charges now
 
-**The buyer archetype.**
-- 100-1,000 person company, often Series B+
-- Has a head of sales, a head of RevOps, and separate people for finding leads and closing deals
-- Currently piecing together outbound enrichment through some combination of ZoomInfo, Apollo, Clearbit, custom Python scripts, manual SDR work
-- Frustrated by the data-quality cost of the current setup but unsure if Clay is the *whole* solution or just one more tool in the stack
-- Increasingly aware that competitors are using Clay to differentiate their outbound motion
+[Five plans](https://www.clay.com/pricing), all with unlimited seats: Free, Flex at $50 a month, Launch from $185, Growth from $495, and Enterprise by quote. You choose how many actions and data credits you want, so Growth at its largest public size is $2,975 a month.
 
-**The appraisal pattern this archetype runs.**
-- **Relevance:** does Clay replace ZoomInfo and Apollo, or is it another tool we add on top?
-- **Threat:** how much RevOps work do we have to do to deploy it? Is the integration path real?
-- **Credibility:** does the salesperson understand the difference between a data-enrichment problem and a workflow-orchestration problem? Most vendors blur these.
-- **Effort:** is the procurement cycle going to be 6 months or 8 weeks?
+Connecting any outside service moved down from an $800 plan to the $495 one. Clay says it wants people to upgrade for what a plan can do, and expects 90% of customers never to reach their action limit.
 
-**The implication.** The Mid-Market / Strategic Clay buyer is uncommonly **methodology-curious.** They want to talk about *how* Clay's approach is different, not just *what* it costs. A real technical conversation about enrichment as a workflow, compared with enrichment as a database, should do better with them than a standard discovery call. Clay's own marketing implicitly screens for this kind of buyer — the buyers who are not methodology-curious self-select to ZoomInfo and Apollo.
+## Where the buyer gives themselves away
 
----
+The obvious sign is a sales job ad that names ZoomInfo or Apollo and never Clay. I tried it on December 28, 2026, with [the search in this project](../tools/README.md), across 205 mostly US tech companies.
 
-## Pricing-model analysis
+42 of them name ZoomInfo or Apollo. 18 of those also name Clay somewhere in their ads, and 24 never do. It looks like a list of 24 people to call, until you see that two of them, [Intercom](https://www.clay.com/customers/intercom) and [Vanta](https://www.clay.com/customers/vanta), have customer stories on Clay's site.
 
-Clay publishes tiered pricing (Free, Launch, Growth, Enterprise), with limits on actions, data credits and features. Public pricing tops out below $1k/month on the visible tier; enterprise pricing is custom.
+An ad can show that a company has a tool. It can't show that it doesn't.
 
-**What the pricing structure tells me.**
+## What an investor would ask
 
-1. **The headline self-serve tier is a wedge product, not the target deal.** Clay's commercial center of gravity is in custom enterprise contracts with 5+ seat counts and substantial credit allocations. I'd expect the sales team to spend its time on those contracts and leave self-serve to run itself.
+- Who pays, and does it last? Clay says it has more than 17,000 customers, [has never lost an enterprise one](https://www.clay.com/blog/100m-arr), and that enterprise spending more than doubles. Those are its own figures. They say nothing about the smaller plans, where I'd expect people to give up on the setup.
+- What does the price assume? [$115M at a $7.1B valuation](https://www.clay.com/blog/series-d) in September 2026, after a year in which Clay says revenue grew fourfold.
+- What could replace it? The work Clay now charges for is work a coding agent can do. One person who builds these systems for a living wrote that the pricing change [made him question his whole setup](https://garrettawolfe.substack.com/p/can-claude-code-replace-clay-whats) and spent 50 hours trying it in Claude Code. Clay's homepage now offers a plugin for coding agents.
 
-2. **The credit-allocation model creates expansion pressure.** Customers pay for enrichment credits; high-velocity outbound teams consume credits faster than the headline tier allocates. This is a structurally good expansion vector — customer success at the platform produces natural pricing-escalation conversations.
+## What would prove me wrong
 
-3. **The integration tier-gating is a sophisticated commercial move.** The most powerful Clay workflows depend on integration access (specifically the LinkedIn-related integrations and certain third-party data sources). Tier-gating these creates clear upgrade triggers when a customer's workflows mature beyond the lower tier's reach.
+If Clay raises its data prices again by the end of 2027, or starts selling on how many contacts it has, then the price cut was only about cost.
 
-**The deal architecture implication.** My guess is that these deals are four- to six-figure annual contracts that take two to four months. I don't have a source for either. The sale is part consulting, because the buyer needs help designing how their outbound will work.
+If its public price per action falls sharply in the same period, coding agents are setting the price, and charging for the work was the weaker place to stand.
 
----
+## What I got wrong
 
-## Messaging teardown
-
-Clay's external messaging is among the most distinctive in the sales-tooling category. The writing voice is specific, founder-led, and confidently methodological — closer to how a behavioral scientist or a research methodologist writes than to standard SaaS marketing.
-
-**What Clay's messaging does right.**
-
-1. **The customer stories carry the most weight.** Clay's customer-case-study format is mechanism-heavy — they show *what the customer's workflow looks like inside Clay,* not just the headline outcome. This is the case-study equivalent of showing the work rather than showing the answer. For a methodology-curious buyer, this is the only case-study format that lands.
-
-2. **The "what Clay is" framing is unusually honest.** Clay's product page resists the urge to call itself an "AI-powered platform" and instead describes the actual mechanic (spreadsheet-shaped data orchestration layer). The honesty about what the product *is*, structurally, is the credibility-deposit that makes the rest of the marketing land.
-
-3. **The community / templates strategy is GTM-aligned.** Clay's user community produces and shares templates (specific workflows that other Clay users can copy). This produces social proof and onboarding-acceleration in one move, and feeds back into the product (template patterns become first-party features). Few competitors in the category have figured out this loop.
-
-**Where the messaging is doing the standard SaaS thing.**
-
-1. **The homepage hero is well-written but doesn't differentiate.** Clay's first-screen messaging reads as competent sales-tooling marketing rather than as distinctive Clay marketing. The differentiation lives a layer deeper (in the product pages, the case studies, the community), but a first-time visitor's first 8 seconds doesn't yet communicate the methodology Clay is actually offering.
-
-2. **The pricing page is more transactional than the rest of the messaging deserves.** Clay's substantive value is workflow-architectural; the pricing page is feature-checklist-shaped. A pricing page that named the *types of outbound motion* each tier supports (rather than the seat-count limit) would be more honest to Clay's actual value proposition.
-
-3. **The "why Clay vs. [competitor]" comparison is implicit but not surfaced.** Clay's competitive position against ZoomInfo / Apollo / Clearbit is strong but not made explicit anywhere in the public surface. Whoever is selling has to construct the comparison from scratch in every conversation; a public comparative messaging surface would reduce that work meaningfully.
-
----
-
-## Where Clay is winning publicly
-
-1. **The product genuinely is different.** Clay is not "ZoomInfo + AI." It is a structurally different category — workflow orchestration with data-enrichment as one of several layers. Competitors are racing to add AI features; Clay is operating one layer above where the AI feature-race is happening. The category leadership is real.
-
-2. **The community is a moat.** The template-sharing community produces both social proof and onboarding-acceleration. New customers can deploy Clay's most powerful workflows by copying templates from the community rather than building from scratch. This collapses time-to-value, which is the metric Mid-Market and Strategic buyers care about most.
-
-3. **Customers publish how they use it.** Someone deciding whether to buy can look at another team's workflow before a sales call.
-
----
-
-## Where Clay is vulnerable
-
-1. **The category-education burden is real.** Clay is selling into a category that mostly doesn't exist yet. Buyers default to thinking of Clay as a ZoomInfo alternative, which is a frame Clay loses on (because ZoomInfo wins the database-shape comparison). The first job in every deal is **frame-shifting the buyer from "data tool" to "workflow tool."** If that shift doesn't happen, the deal goes to the incumbent.
-
-2. **The implementation curve is non-trivial.** Clay's most powerful workflows require non-trivial setup — chained columns, conditional logic, integration configuration. Customers who deploy Clay without the right setup investment underuse it dramatically, which then surfaces in renewal conversations as "we never really got value." This is a structurally fixable problem (customer success, more templates, better onboarding) but it's a present-tense risk the seller has to be honest about. Promise results too soon and customers leave. Be blunt about the setup and some will go to a competitor who wasn't. The honest version is to say how long setup takes and how many hours a week the customer has to give it.
-
----
-
-## Limits
-
-Written from public information in mid-2026. I don't know the company's real deal mix, close rates or forecasts, so treat this as a starting point. If something is wrong, open an issue.
-
-## Checked again, December 2026
-
-I first listed the plans under old names. An archived pricing page from June 9 already said Free, Launch and Growth, so I corrected them. The homepage still doesn't mention ZoomInfo or Apollo.
+- I said Clay never compares itself with ZoomInfo or Apollo in public. It has a page for each: [ZoomInfo](https://www.clay.com/blog/clay-vs-zoominfo), dated September 2026, and [Apollo](https://www.clay.com/blog/clay-vs-apollo), dated August. Its homepage names neither.
+- I said public pricing stopped below $1,000 a month and treated seats as something Clay charges for. Neither is true.
+- I missed the March price change, which was already public.
+- I put a complaint in quotation marks as if a customer had said it. Nobody had.
+- I left out the agencies.

@@ -1,74 +1,47 @@
-# Willow's first enterprise motion
+# Willow: what happens if the security review comes first
 
-> A one-page look at how Willow could sell, by Marion Moranetz.
-> Built from public surfaces — willowvoice.com, the pricing page, its YC
-> job ad (live 2026-06-11). Where I'm inferring I say so. No inside data;
-> this is how it looks from outside.
+> Willow turns speech into text in any app. Written from its site, pricing page and job ad in June 2026, and rewritten on December 28, 2026. What I got wrong is at the end.
 
----
+Willow was hiring its first enterprise salesperson. [The ad](https://www.ycombinator.com/companies/willow/jobs/gfGtPor-founding-account-executive) describes the plan: look at usage data, find companies where people already use Willow, help the ones who like it, and spread from team to team. Security questionnaires come up later, as something to handle on the way to a contract.
 
-## The situation, stated plainly
+I'd move security to the front.
 
-Fifty thousand individual users, organic footholds inside Uber and Gusto,
-and a job ad that already describes the plan: score accounts by usage, help
-the people who like it, and grow from there. Here is what the ad leaves out.
+## The call I'd make first
 
-## The asymmetric move: the security review is the outbound
+Willow [keeps no dictation by default](https://willowvoice.com/security). On a personal account, though, that's a setting, and the company employing that person has no say in it. The [Business plan](https://willowvoice.com/pricing) enforces it for everyone.
 
-Look at what Willow actually is, from an IT director's chair: employees
-speaking emails, Slack messages, legal notes, and health information into a
-third-party transcription service — on personal $12/month cards, invisible
-to procurement. Willow's pricing page gates SOC 2 behind the enterprise
-tier. Put those together and every shadow-IT cluster in its usage data is
-not just an expansion signal. It is a compliance event the company hasn't
-noticed yet.
+So the first message to an IT director could be:
 
-Most salespeople would treat the security review as the obstacle at the end of the
-deal. At Willow it should be the first touch: "You have 40 employees
-dictating company communications through us today. Here is the SOC 2 path
-that makes that okay." That is not fear-selling — it is true, it is urgent,
-and the alternative (IT discovers it in a DLP audit and bans the tool) is
-worse for everyone including the users. The deal starts as risk containment
-and closes as a productivity contract. The usage-scoring system the job ad
-asks for should rank accounts by *unmanaged-seat density*, not just seat
-count — that is the compelling-event variable.
+> Forty people at your company use Willow on personal accounts. We don't keep their dictation by default, but on their plan you can't enforce that. On Business you can.
 
-## The second lane nobody is selling: accommodation budgets
+I'd rank companies by how many people use Willow outside a company plan. A company with 40 of those has a question somebody will have to answer. A company with 40 paid seats has already answered it.
 
-Willow's heaviest users almost certainly include people who dictate out of
-need, not preference — RSI, hand injuries, accessibility. US employers run
-legally mandated accommodation processes with budget attached, separate
-from productivity software budgets, with almost no proactive vendors in the
-voice-typing seat (the incumbent there prices like a medical device). The
-champion who *needs* Willow is the most motivated champion in the book, and
-the procurement lane they unlock has mandate behind it. I'd build this as
-the quiet second pipeline: small deals, near-zero competition, logos that
-convert to floor-wide expansion later.
+## Who that call could hurt
 
-## What the public surface gets right
+The people it exposes are the ones who like Willow most. They may have installed something their employer never approved, and the vendor would be the one telling on them.
 
-1. **The pricing ladder already does expansion math.** Team at $10/seat
-   undercuts Individual at $12 — aggregation is structurally incentivized
-   before a salesperson ever calls. Smart, and underexploited in messaging.
-2. **The product page sells the mechanic** (hotkey → speak → formatted
-   text, "works anywhere"), not an abstraction. Five-times-faster is a
-   testable claim, and testable claims close.
-3. **The job ad names the CEO and invites direct email.** A company that
-   screens for proactivity by design will probably accept a seller who gives
-   buyers a reason to act now.
+I read Willow's [privacy policy](https://willowvoice.com/privacy-policy) and couldn't find anything about telling a customer's employer. I'd ask the heaviest user first, and give IT a count with no names. If that user says no, I'd leave the company alone.
 
-## The gap I see
+## Where the buyer gives themselves away
 
-I got this one wrong. I wrote that the site said nothing about what happens to audio and transcripts. An archived copy of the homepage from June 12 already advertised zero data retention and a privacy mode, and a June 21 copy of the security page says audio isn't stored and isn't used for training without consent.
+Mostly in Willow's own data, which only Willow can see. I looked for a public version on December 28, 2026, by [searching the job ads](../tools/README.md) of 207 mostly US tech companies for the names of dictation apps. One company named one: Andreessen Horowitz, in two ads for IT engineers. The app was Wispr Flow, a rival.
 
-What's left is narrower. In June the pricing page listed SOC 2 and zero data retention only under the enterprise plan, while the homepage advertised both to everyone. An IT director would ask which one covers the staff already using it on cheaper plans.
+## What an investor would ask
 
-## What this teardown is not
+- Does the security call help Willow or its rival? [Wispr Flow](https://wisprflow.ai/pricing) lists SOC 2 on every plan and signs a health-data agreement from $18 a seat. Willow's Business plan is $28. Starting a security review may mean starting one for both.
+- Can the smaller plan get through a real review? Single sign-on and a data processing agreement come only with Willow's Enterprise plan, by quote.
+- How independent are the big names? Willow's Gusto story is about [co-founder Tomer London](https://willowvoice.com/case-study/tomer-london), who is [also an investor in Willow](https://techcrunch.com/2025/11/12/willows-voice-keyboard-lets-you-type-across-all-your-ios-apps-and-actually-edit-what-you-said/).
+- How many people is it? The homepage says 200,000 professionals and the enterprise page says 150,000 a day. Both are Willow's own counts. The free plan now has unlimited dictation, so many of them would never appear on a company card.
 
-Inside knowledge, an endorsement, or a promise the idea survives contact
-with non-public reality. It is what I could see from outside, taken
-seriously.
+## What would prove me wrong
 
-## Checked again, December 2026
+Willow has published three stories about teams: [Sun Country Airlines](https://willowvoice.com/case-study/sun-country-airlines), [G2](https://willowvoice.com/case-study/g2) and [Arizona State University](https://willowvoice.com/case-study/arizona-state-university). All three are told as stories about writing faster or more clearly.
 
-Prices have changed. Pro is $12 a month billed yearly and Business is $28, so the team plan no longer costs less than the individual one. SOC 2 and enforced zero retention now come with Business, which makes the security call easier to act on: there is a plan to point to without a custom contract.
+If the ones it publishes by the end of June 2027 are too, and none begins with IT finding people already using it, then security is a step in the deal and a poor reason to call.
+
+## What I got wrong
+
+- I wrote that the site said nothing about what happens to recordings. It did, in June.
+- I called this "a compliance event the company hasn't noticed yet". With nothing kept by default, that was too strong.
+- I wrote that nobody was selling dictation as a workplace accommodation. [Dragon has a page for it](https://dragon.nuance.com/en-us/accessibility-solutions-for-business). I also had no source for saying those budgets are separate.
+- I liked that the team plan cost less per person than the individual one. The prices have changed and it no longer does.
