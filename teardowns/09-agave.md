@@ -48,4 +48,4 @@ By the end of June 2027 Agave should have published more customer stories. If at
 - My example call told a contractor about "the double entry that causes". It could have been wrong in its first line, because the two systems may already be connected.
 - I didn't mention that Procore sells a competing connector.
 - I wrote that no sales tool sold a list of companies by the software in their job ads. [TheirStack](https://theirstack.com/en) sells that.
-- I said to wait before leading with AI, because it wasn't on sale yet. By December [Agave's own job ad](https://www.ycombinator.com/companies/agave/jobs/OUR5D9v-account-executive-in-person-remote-optional) said a third of new deals include an AI product.
+- I said to wait before leading with AI, because it wasn't on sale yet. By December [Agave's own job ad](https://www.ycombinator.com/companies/agave/jobs/OUR5D9v-account-executive) said a third of new deals include an AI product.
