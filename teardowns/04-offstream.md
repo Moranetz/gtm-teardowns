@@ -1,76 +1,50 @@
-# Offstream's first outbound motion
+# Offstream: the list of buyers also shows who they already bought from
 
-> A one-page look at how Offstream could sell, by Marion Moranetz.
-> Built from public surfaces — its site, its YC job ad (live 2026-06-11) and its
-> YC company page. Where I'm inferring I say so. No inside data; this is how it looks from outside.
+> Offstream helps people who make biochar, a charcoal that keeps carbon in the ground, get their projects certified so they can sell carbon credits. Written in June 2026 and rewritten on December 28, 2026, after I opened the documents behind my own list. What I got wrong is at the end.
 
----
+Carbon registries publish the projects they're reviewing. In June I thought that made them a free list of people who needed Offstream: anyone who had registered a project and hadn't earned a credit yet was in the middle of the paperwork Offstream sells help with.
 
-## The situation, stated plainly
+In December I counted them on [Isometric's registry](https://registry.isometric.com/projects). There were 29 biochar projects with no certificates, from 26 companies. That looked like half of the 50 developers [Offstream's job ad](https://web.archive.org/web/20260615165320/https://www.ycombinator.com/companies/offstream/jobs/bymOBHg-founding-account-executive) wanted its first salesperson to find.
 
-Fifty-plus projects, registry partnerships with Isometric and Rainbow, inbound
-and channel pipeline already flowing — and the job ad says
-inbound isn't enough. The first sales hire is being asked
-to build outbound in a market where the entire buyer universe might be a few
-hundred serious biochar developers worldwide. That is not a volume game. Every
-mishandled first call burns a measurable percentage of the addressable market.
+Then I read what those companies had filed. Each project links to a long design document, and one of the questions it answers is how data gets from the site into storage. The answer often names a vendor.
 
-The obvious start is writing cold emails. I'd start with where the list of
-names comes from, because there are so few of them.
+| What the 26 companies had | Companies |
+|---|---|
+| Offstream already | 8 |
+| Another named vendor | 8 |
+| Their own system | 2 |
+| No vendor named | 8 |
 
-## The asymmetric move: the registries are the buying signal
+Six of the first eight name Offstream in the document. The other two are logos on [Offstream's homepage](https://www.useoffstream.com/). Cula appears for three companies and Varaha for two. Three more vendors appear once each.
 
-Offstream integrates with carbon registries, and registries publish. Isometric
-in particular treats radical transparency as brand — project listings, credit
-issuances, protocol versions, all public. If the same holds across the
-registries Offstream touches (verify before building on it), then the cleanest
-prospecting database in this category is sitting in public view: who is
-developing, at what stage, under which protocol, with what issuance history.
+So the list wasn't 26 buyers. It was eight at most, and at least four of those mention a monitoring system without saying whose it is.
 
-A developer who just registered a project but hasn't issued credits is
-in the middle of the paperwork Offstream sells help with. A developer with a stalled issuance history is
-living the exact Excel-and-emailed-PDFs problem Offstream's homepage describes. The
-list is free and names the companies, and the job
-ad's 30-day goal ("map 50 new target developers") could be built from it,
-ranked by compliance stage instead of alphabetically. The same logic extends
-upstream: Offstream's Dynamic LCA is a *feasibility-stage* tool, which means the
-ICP includes people who aren't producers yet — feedstock owners and project
-financiers running "should we build this" math. Registry pre-listings and
-conference attendee lists are where they surface first.
+## What the list is good for
 
-## What the public surface gets right
+It's too late for a first sale. Offstream's own [Terraton story](https://www.useoffstream.com/resources/mrv-is-a-service-not-software-how-terraton-closed-its-first-carbon-credit-deal-in-60-days-by-outsourcing-to-offstream) has the customer needing a monitoring provider to win its first credit deal, before it had earned a credit. By the time a project is public, that choice has often been made.
 
-1. **The mechanism is named honestly.** The site says what the product is —
-   LCA-anchored document generation plus integrated dMRV — instead of hiding
-   behind "AI-powered platform." For a buyer who has been burned by consultant
-   opacity, that is a credibility deposit.
-2. **"Vanta for carbon compliance" does real work.** It imports a known
-   commercial motion (compliance-as-software, land-and-expand on audit pain)
-   and shows what a deal should look like.
-3. **The job ad itself sells.** Day-30/day-90 expectations written into the
-   job ad is the most honest hiring artifact in this batch of postings.
+I'd use it for two other things. It shows who is winning: on this one registry, on this one day, Offstream had as many of these companies as every other named vendor together. And it shows trouble. [One project](https://registry.isometric.com/project/prj_1K051N4HQ1S02170) was marked "validation unsuccessful", which says more than waiting does, because everybody waits.
 
-## The gap I see
+To find people before they choose, I'd look for the news that comes first, like a new plant, its financing or an early credit sale. I haven't tested that.
 
-The homepage comparison table claims **"transparent pricing." The pricing page
-is a 404.** That mismatch lands on the first sales hire: a fiduciary buyer who has
-been quoted opaque consultant retainers will test the transparency claim in
-the first twenty minutes. Either pricing goes public, or the claim comes off
-the table, or every first call starts with the contradiction.
-It costs almost nothing to fix, and it's the cheapest improvement I could
-see from outside.
+## What an investor would ask
 
-## What this teardown is not
+Who pays? The developers do. [An interview from June 2025](https://biochartoday.com/blog/industry-insights/offstream-streamlining-biochar-carbon-credit-certification/) describes a software subscription. Offstream publishes no prices, and its pricing page is a 404. Terraton puts its own saving at $150,000 to $300,000 a year in people it didn't have to hire. That's a customer's estimate on Offstream's site.
 
-Inside knowledge, an endorsement, or a promise the idea survives contact with
-non-public reality. It is what I could see from outside, taken seriously.
+Who is behind it? [Y Combinator, FundersClub, Collab Fund and Ponderosa](https://www.useoffstream.com/careers). I couldn't find how much it has raised.
 
-## Checked again, December 2026
+What could replace it? The registry. In October 2026 [Isometric added a check](https://isometric.com/changelog) that runs a supplier's project design through its own AI agent before it's submitted. If the registry helps people write the document, there's less left to sell.
 
-"Transparent pricing" is gone from the homepage. The pricing page is still a 404.
+## What would prove me wrong
 
-The site now sells a managed service ("We handle compliance") and lists one-time reports, including a feasibility check. It names Isometric, Puro.earth and Rainbow as partners.
+Look again at the end of 2027 at the eight companies that named no vendor: Alcom, agriCARBON, Carboneyes, Corigin, FusionPact, Green Carbon, Kisiwa Farming and Varhad. If most of those still going have certificates and still name nobody, they never needed one, and being on the list was no reason to call.
 
-I also opened [Isometric's public list](https://registry.isometric.com/projects) on December 27 to see whether it gives you names. It does. Of 91 projects, 45 make biochar, and 29 of those had no certificates yet. Every one shows the company behind it, which comes to 26 companies. Four of the 29 still said their first certificates were expected in 2026, with four days left.
+If most have picked a vendor by then, I gave up on the list too early.
 
-That's about half of the job ad's "50 new target developers" from one page. Waiting is normal in this market, though, so being on the list doesn't mean a company is struggling with its paperwork. I haven't asked any of them.
+## What I got wrong
+
+- I called the registry the cleanest list of buyers in the market, and later "about half" of the 50 names. I hadn't opened the project documents.
+- I said Offstream's homepage talked about Excel and emailed PDFs. Those words were in [its launch post](https://www.ycombinator.com/launches/LS0-offstream-streamlined-carbon-compliance-for-project-developers).
+- I guessed there were a few hundred serious developers in the world. I had no source.
+
+Being named in a filing shows a working relationship. It doesn't show who is paying today, and a vendor could be involved without being mentioned.

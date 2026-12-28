@@ -54,8 +54,8 @@ I haven't tested any of these on a buyer. In December 2026 I only checked whethe
 
 | Study | The signal | On second look |
 |---|---|---|
-| [Agave](teardowns/09-agave.md) | Accounting ads that name a system Agave connects to | The ads still do it. Many hide the employer, which fails question 1, but [some contractors post under their own name](https://contegracc.com/construction-project-accountant/) |
-| [Offstream](teardowns/04-offstream.md) | Carbon projects registered with no credits issued yet | Passes question 1: one registry's list names 26 biochar companies still waiting. Question 3 is open, because waiting is normal |
+| [Agave](teardowns/09-agave.md) | Accounting ads that name a system Agave connects to | Weak. The two systems may already be connected. Ads that describe fixing the connection are better and rarer: three of the 12 contractors I found |
+| [Offstream](teardowns/04-offstream.md) | Carbon projects registered with no credits issued yet | Mostly fails. One registry names 26 biochar companies still waiting. Their own filings show 18 already had a vendor or their own system, and eight of those had Offstream |
 | [Onyx](teardowns/08-onyx.md) | Users asking how to set up single sign-on | Wrong. That's in the free version, so it fails question 4 |
 | [Onyx](teardowns/08-onyx.md) | Users asking about permissions across departments | It's in the paid plan, but only eight outsiders have put it in a title, among 1,646 issues. Too few to build a list from |
 | [Clay](teardowns/02-clay.md) | Sales ads that name ZoomInfo or Apollo and never Clay | Fails. 24 of the 205 companies I searched fit, and at least two of them are already Clay customers. An ad can't show that a company doesn't have something |

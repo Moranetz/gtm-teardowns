@@ -2,7 +2,7 @@
 
 Companies are often most candid when they're writing for somebody else.
 
-A contractor hiring an accountant lists the software the accountant must know. The ad is meant for applicants, but a company like Agave, which connects to that software, could read it as a list of who to call. At least one carbon registry publishes its projects and the credits they've issued, which could show Offstream who is stuck. Offstream gave something away too: its homepage promised transparent pricing while the pricing page returned a 404. The promise has since been removed.
+A contractor hiring an accountant lists the software the accountant must know. The ad is meant for applicants, but a company like Agave, which connects that software, can read it too. The useful part turned out to be the duties: an ad for someone to fix a broken connection comes from a contractor who has already paid for one. A carbon registry publishes the companies waiting for their first credits, which looked like a list of buyers for Offstream. Their own filings showed that 18 of the 26 already had a vendor or a system of their own, and eight of those had Offstream.
 
 These are nine short studies of how software companies sell, for founders working out who to approach first. They use pricing pages, job posts, docs and public records. The method has an uncomfortable side. In the Willow study, the opening call tells a company that its staff are already dictating work messages into software nobody approved.
 
@@ -12,9 +12,9 @@ By Marion Moranetz, [github.com/Moranetz](https://github.com/Moranetz)
 
 | Company | What to read it for |
 | --- | --- |
-| [Agave](teardowns/09-agave.md) | Contractors announce their own software pain in job ads |
+| [Agave](teardowns/09-agave.md) | The buyer is often a contractor whose first connector failed |
 | [Willow](teardowns/05-willow.md) | A security review as the reason to call |
-| [Offstream](teardowns/04-offstream.md) | Public registries as a list of who needs to buy |
+| [Offstream](teardowns/04-offstream.md) | A public registry that shows which vendor each buyer already picked |
 | [Onyx](teardowns/08-onyx.md) | Finding buyers among people who already run the open-source version |
 | [Domu](teardowns/07-domu.md) | A homepage that gives away the expansion plan |
 | [JustAI / Just Words](teardowns/06-justwords.md) | Using the product to sell the product |
