@@ -1,5 +1,9 @@
 # How nine software companies sell
 
+<img src="docs/nineteen-taken.jpg" width="440" alt="A box of 26 chocolates with 19 already eaten. The card says 26 BUYERS, 19 TAKEN.">
+
+<sub>The 26 companies are from [the Offstream study](teardowns/04-offstream.md).</sub>
+
 These are nine short studies of how software companies sell, for founders working out who to approach first. They use pricing pages, job posts, docs and public records. The method has an uncomfortable side. In the Willow study, the opening call tells a company that its staff are already dictating work messages into software nobody approved.
 
 A contractor hiring an accountant lists the software the accountant must know. The ad is meant for applicants, but a company like Agave, which connects that software, can read it too. The useful part turned out to be the duties: an ad for someone to fix a broken connection probably comes from a contractor who has already paid for one. A carbon registry publishes the companies waiting for their first credits, which looked like a list of buyers for Offstream. At least 19 of the 26 already had a vendor or a system of their own, and eight of those had Offstream.
