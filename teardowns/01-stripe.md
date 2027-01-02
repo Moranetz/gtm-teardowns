@@ -33,7 +33,7 @@ A company that's rebuilding its billing says so when it hires. I had the job boa
 | [Deepgram](https://jobs.ashbyhq.com/Deepgram/ea7228e9-02ec-4d6f-876c-17ad8ffec8bc) | "Lead the choice of billing platform" |
 | [n8n](https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a) | "Lead the migration off Paddle Classic" |
 | [E2B](https://jobs.ashbyhq.com/e2b/efc5fc81-83b7-40f6-8c00-a5a8bf508fe5) | Take over billing "end to end and redesign it" |
-| [ElevenLabs](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) | Move enterprise pricing and usage, and support "new payment providers" |
+| [ElevenLabs](https://web.archive.org/web/20261023104446/https://jobs.ashbyhq.com/elevenlabs/e4e0450f-d139-4f8e-b210-2f326a680d90) | Move enterprise pricing and usage, and support "new payment providers" |
 | [Suno](https://jobs.ashbyhq.com/suno/16c7d5bf-e43c-4319-bdfc-6a7dbdf58e43) | An "in-progress migration" of its billing |
 | [Railway](https://jobs.ashbyhq.com/Railway/5f51771e-339f-49f9-8da2-e3c7179c7bad) | "Re-architect billing end-to-end" |
 
